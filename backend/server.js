@@ -34,6 +34,8 @@ app.get("/api/topics", (req, res) => {
   }
 });
 
+
+
 // ✅ Create a new exam with student codes + file
 app.post("/api/exams/create", (req, res) => {
   try {
@@ -131,8 +133,11 @@ app.get("/api/exams/code/:code", (req, res) => {
   }
 });
 
+
 const PORT = 5000;
-app.listen(PORT, () => console.log(`✅ Server running on http://localhost:${PORT}`));
+app.listen(8000, "0.0.0.0", () => {
+    console.log("Backend running");
+});
 
 const resultsRouter = require("./routes/results");
 app.use("/api", resultsRouter);
