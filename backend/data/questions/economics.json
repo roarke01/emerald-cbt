@@ -1,0 +1,2310 @@
+[
+  {
+    "id": 1,
+    "topic": "INTRODUCTION TO ECONOMICS",
+    "question": "Economics is best defined as the study of how people",
+    "options": [
+      "use limited resources to satisfy unlimited wants",
+      "produce goods and services for export",
+      "accumulate wealth and property",
+      "avoid scarcity in all situations"
+    ],
+    "answer": "use limited resources to satisfy unlimited wants"
+  },
+  {
+    "id": 2,
+    "topic": "INTRODUCTION TO ECONOMICS",
+    "question": "The basic economic problem of scarcity arises because",
+    "options": [
+      "resources are limited while human wants are unlimited",
+      "wants are limited but resources are unlimited",
+      "production is less than consumption",
+      "governments control all resources"
+    ],
+    "answer": "resources are limited while human wants are unlimited"
+  },
+  {
+    "id": 3,
+    "topic": "INTRODUCTION TO ECONOMICS",
+    "question": "Which of the following statements is TRUE about wants?",
+    "options": [
+      "They can be completely satisfied",
+      "They are limited in number",
+      "They vary with time and place",
+      "They are always the same for every individual"
+    ],
+    "answer": "They vary with time and place"
+  },
+  {
+    "id": 4,
+    "topic": "INTRODUCTION TO ECONOMICS",
+    "question": "An example of a free good is",
+    "options": ["air", "gold", "crude oil", "electricity"],
+    "answer": "air"
+  },
+  {
+    "id": 5,
+    "topic": "INTRODUCTION TO ECONOMICS",
+    "question": "Economics can be classified as a social science because it",
+    "options": [
+      "studies human behavior in relation to resources",
+      "involves only mathematical models",
+      "does not use scientific methods",
+      "is concerned with chemical processes"
+    ],
+    "answer": "studies human behavior in relation to resources"
+  },
+  {
+    "id": 6,
+    "topic": "BASIC ECONOMIC CONCEPTS",
+    "question": "Opportunity cost is best described as",
+    "options": [
+      "the value of the next best alternative forgone",
+      "the total money spent on an item",
+      "the cost of production",
+      "the difference between profit and loss"
+    ],
+    "answer": "the value of the next best alternative forgone"
+  },
+  {
+    "id": 7,
+    "topic": "BASIC ECONOMIC CONCEPTS",
+    "question": "The problem of choice in economics arises mainly because",
+    "options": [
+      "resources are scarce",
+      "people are selfish",
+      "production is difficult",
+      "governments make poor policies"
+    ],
+    "answer": "resources are scarce"
+  },
+  {
+    "id": 8,
+    "topic": "BASIC ECONOMIC CONCEPTS",
+    "question": "Which of the following is NOT a factor of production?",
+    "options": ["Capital", "Labour", "Wages", "Land"],
+    "answer": "Wages"
+  },
+  {
+    "id": 9,
+    "topic": "BASIC ECONOMIC CONCEPTS",
+    "question": "Human wants are said to be insatiable because",
+    "options": [
+      "they cannot all be satisfied at the same time",
+      "people are greedy",
+      "resources are unlimited",
+      "they depend on government provision"
+    ],
+    "answer": "they cannot all be satisfied at the same time"
+  },
+  {
+    "id": 10,
+    "topic": "BASIC ECONOMIC CONCEPTS",
+    "question": "In economics, production refers to",
+    "options": [
+      "creation of utility",
+      "manufacturing of goods only",
+      "distribution of income",
+      "increasing population growth"
+    ],
+    "answer": "creation of utility"
+  },
+  {
+    "id": 11,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – GRAPHS, TABLES AND CHARTS",
+    "question": "The horizontal axis in an economic graph usually represents",
+    "options": ["quantity", "price", "time", "revenue"],
+    "answer": "quantity"
+  },
+  {
+    "id": 12,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – GRAPHS, TABLES AND CHARTS",
+    "question": "A table showing demand at various prices is called a",
+    "options": [
+      "demand schedule",
+      "supply chart",
+      "price index",
+      "bar graph"
+    ],
+    "answer": "demand schedule"
+  },
+  {
+    "id": 13,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – GRAPHS, TABLES AND CHARTS",
+    "question": "A bar chart is most suitable for showing",
+    "options": [
+      "comparisons among categories",
+      "trends over long periods",
+      "proportions of a whole",
+      "mathematical correlations"
+    ],
+    "answer": "comparisons among categories"
+  },
+  {
+    "id": 14,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – GRAPHS, TABLES AND CHARTS",
+    "question": "Which of the following is NOT a graphical representation of data?",
+    "options": ["Pie chart", "Histogram", "Index table", "Line graph"],
+    "answer": "Index table"
+  },
+  {
+    "id": 15,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – GRAPHS, TABLES AND CHARTS",
+    "question": "The point where two curves intersect in a graph represents",
+    "options": [
+      "equilibrium",
+      "zero output",
+      "maximum cost",
+      "perfect elasticity"
+    ],
+    "answer": "equilibrium"
+  },
+  {
+    "id": 16,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – MEASURES OF CENTRAL TENDENCY",
+    "question": "The most frequently occurring value in a data set is called the",
+    "options": ["mean", "median", "mode", "range"],
+    "answer": "mode"
+  },
+  {
+    "id": 17,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – MEASURES OF CENTRAL TENDENCY",
+    "question": "The arithmetic average of a data set is the",
+    "options": ["mean", "mode", "median", "frequency"],
+    "answer": "mean"
+  },
+  {
+    "id": 18,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – MEASURES OF CENTRAL TENDENCY",
+    "question": "If the data values are 2, 4, 6, 8, 10, the median is",
+    "options": ["5", "6", "7", "8"],
+    "answer": "6"
+  },
+  {
+    "id": 19,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – MEASURES OF CENTRAL TENDENCY",
+    "question": "The measure least affected by extreme values is the",
+    "options": ["mean", "median", "mode", "average"],
+    "answer": "median"
+  },
+  {
+    "id": 20,
+    "topic": "BASIC TOOLS OF ECONOMIC ANALYSIS – MEASURES OF CENTRAL TENDENCY",
+    "question": "Which of these measures can be determined graphically?",
+    "options": ["Mean", "Median", "Mode", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "id": 21,
+    "topic": "THEORY OF DEMAND",
+    "question": "The law of demand states that as price increases, quantity demanded",
+    "options": [
+      "decreases",
+      "increases",
+      "remains constant",
+      "becomes negative"
+    ],
+    "answer": "decreases"
+  },
+  {
+    "id": 22,
+    "topic": "THEORY OF DEMAND",
+    "question": "A movement along the demand curve is caused by",
+    "options": [
+      "a change in the price of the good",
+      "a change in consumer income",
+      "a change in population size",
+      "a change in taste"
+    ],
+    "answer": "a change in the price of the good"
+  },
+  {
+    "id": 23,
+    "topic": "THEORY OF DEMAND",
+    "question": "If the demand for a good increases when income increases, the good is",
+    "options": ["a normal good", "an inferior good", "a free good", "a public good"],
+    "answer": "a normal good"
+  },
+  {
+    "id": 24,
+    "topic": "THEORY OF DEMAND",
+    "question": "When the price of a good falls and total revenue decreases, demand is said to be",
+    "options": ["inelastic", "elastic", "unitary elastic", "perfectly elastic"],
+    "answer": "inelastic"
+  },
+  {
+    "id": 25,
+    "topic": "THEORY OF DEMAND",
+    "question": "Two goods are said to be complementary if",
+    "options": [
+      "an increase in the price of one decreases the demand for the other",
+      "they serve the same purpose",
+      "they can be substituted for one another",
+      "they have no relationship"
+    ],
+    "answer": "an increase in the price of one decreases the demand for the other"
+  },
+  {
+    "id": 26,
+    "topic": "THEORY OF SUPPLY",
+    "question": "The law of supply states that as price increases, quantity supplied",
+    "options": [
+      "increases",
+      "decreases",
+      "remains constant",
+      "becomes zero"
+    ],
+    "answer": "increases"
+  },
+  {
+    "id": 27,
+    "topic": "THEORY OF SUPPLY",
+    "question": "Which of the following would cause a shift of the supply curve?",
+    "options": [
+      "technological improvement",
+      "a change in the price of the good itself",
+      "a movement along the same curve",
+      "a decrease in quantity demanded"
+    ],
+    "answer": "technological improvement"
+  },
+  {
+    "id": 28,
+    "topic": "THEORY OF SUPPLY",
+    "question": "An increase in production costs will cause the supply curve to",
+    "options": ["shift leftward", "shift rightward", "remain unchanged", "become horizontal"],
+    "answer": "shift leftward"
+  },
+  {
+    "id": 29,
+    "topic": "THEORY OF SUPPLY",
+    "question": "When supply is perfectly inelastic, the supply curve is",
+    "options": ["vertical", "horizontal", "upward-sloping", "downward-sloping"],
+    "answer": "vertical"
+  },
+  {
+    "id": 30,
+    "topic": "THEORY OF SUPPLY",
+    "question": "An improvement in technology generally leads to",
+    "options": [
+      "an increase in supply",
+      "a decrease in supply",
+      "a fall in demand",
+      "a rise in prices"
+    ],
+    "answer": "an increase in supply"
+  },
+  {
+    "id": 31,
+    "topic": "DIVISION OF LABOUR AND SPECIALIZATION",
+    "question": "Division of labour means",
+    "options": [
+      "breaking production into smaller tasks",
+      "using machines in production",
+      "producing only one type of good",
+      "reducing labour force"
+    ],
+    "answer": "breaking production into smaller tasks"
+  },
+  {
+    "id": 32,
+    "topic": "DIVISION OF LABOUR AND SPECIALIZATION",
+    "question": "A major advantage of specialization is that it",
+    "options": [
+      "increases efficiency and output",
+      "reduces skills of workers",
+      "increases production cost",
+      "causes unemployment"
+    ],
+    "answer": "increases efficiency and output"
+  },
+  {
+    "id": 33,
+    "topic": "DIVISION OF LABOUR AND SPECIALIZATION",
+    "question": "Which of the following is a disadvantage of division of labour?",
+    "options": [
+      "Monotony and boredom",
+      "Improved quality",
+      "Increased productivity",
+      "Skill development"
+    ],
+    "answer": "Monotony and boredom"
+  },
+  {
+    "id": 34,
+    "topic": "DIVISION OF LABOUR AND SPECIALIZATION",
+    "question": "Division of labour is most suitable in",
+    "options": ["large-scale production", "small-scale production", "subsistence farming", "domestic work"],
+    "answer": "large-scale production"
+  },
+  {
+    "id": 35,
+    "topic": "DIVISION OF LABOUR AND SPECIALIZATION",
+    "question": "The process of concentrating on the production of a narrow range of goods is called",
+    "options": ["specialization", "commercialization", "industrialization", "globalization"],
+    "answer": "specialization"
+  },
+  {
+    "id": 36,
+    "topic": "SCALE OF PRODUCTION",
+    "question": "Internal economies of scale arise from",
+    "options": [
+      "expansion of a firm’s own operations",
+      "growth of the entire industry",
+      "government regulation of prices",
+      "increase in consumer income"
+    ],
+    "answer": "expansion of a firm’s own operations"
+  },
+  {
+    "id": 37,
+    "topic": "SCALE OF PRODUCTION",
+    "question": "Which of the following is an external economy of scale?",
+    "options": [
+      "Improved transportation network in an industrial area",
+      "Training of workers within a firm",
+      "Bulk purchase of raw materials by a firm",
+      "Use of efficient machines by a company"
+    ],
+    "answer": "Improved transportation network in an industrial area"
+  },
+  {
+    "id": 38,
+    "topic": "SCALE OF PRODUCTION",
+    "question": "When a firm grows too large and becomes inefficient, it experiences",
+    "options": [
+      "diseconomies of scale",
+      "external economies",
+      "perfect competition",
+      "technological progress"
+    ],
+    "answer": "diseconomies of scale"
+  },
+  {
+    "id": 39,
+    "topic": "SCALE OF PRODUCTION",
+    "question": "Which of the following is NOT an advantage of large-scale production?",
+    "options": [
+      "Managerial inefficiency",
+      "Lower cost per unit",
+      "Better use of machinery",
+      "Ability to attract skilled labour"
+    ],
+    "answer": "Managerial inefficiency"
+  },
+  {
+    "id": 40,
+    "topic": "SCALE OF PRODUCTION",
+    "question": "Economies of scale help firms to",
+    "options": [
+      "reduce average cost as output increases",
+      "increase cost per unit produced",
+      "limit output and raise prices",
+      "produce at constant cost"
+    ],
+    "answer": "reduce average cost as output increases"
+  },
+  {
+    "id": 41,
+    "topic": "BASIC ECONOMIC PROBLEMS OF THE SOCIETY",
+    "question": "The basic economic problems of all societies include",
+    "options": [
+      "what to produce, how to produce, and for whom to produce",
+      "how to vote, where to live, and what to wear",
+      "how to save, where to invest, and what to import",
+      "how to trade, what to tax, and what to subsidize"
+    ],
+    "answer": "what to produce, how to produce, and for whom to produce"
+  },
+  {
+    "id": 42,
+    "topic": "BASIC ECONOMIC PROBLEMS OF THE SOCIETY",
+    "question": "Which of the following is NOT a basic economic problem?",
+    "options": [
+      "Inflation control",
+      "How to produce",
+      "What to produce",
+      "For whom to produce"
+    ],
+    "answer": "Inflation control"
+  },
+  {
+    "id": 43,
+    "topic": "BASIC ECONOMIC PROBLEMS OF THE SOCIETY",
+    "question": "The problem of ‘how to produce’ is mainly concerned with",
+    "options": [
+      "choosing the best combination of factors of production",
+      "deciding the kind of goods to produce",
+      "selecting consumers for goods",
+      "determining total national income"
+    ],
+    "answer": "choosing the best combination of factors of production"
+  },
+  {
+    "id": 44,
+    "topic": "BASIC ECONOMIC PROBLEMS OF THE SOCIETY",
+    "question": "The problem of scarcity gives rise to the problem of",
+    "options": [
+      "choice",
+      "excess supply",
+      "unemployment",
+      "inflation"
+    ],
+    "answer": "choice"
+  },
+  {
+    "id": 45,
+    "topic": "BASIC ECONOMIC PROBLEMS OF THE SOCIETY",
+    "question": "‘For whom to produce’ relates to the issue of",
+    "options": [
+      "distribution of goods and services",
+      "cost of production",
+      "availability of raw materials",
+      "method of production"
+    ],
+    "answer": "distribution of goods and services"
+  },
+  {
+    "id": 46,
+    "topic": "FIRMS AND INDUSTRY",
+    "question": "A firm can be best defined as",
+    "options": [
+      "an individual or group engaged in production",
+      "a market where goods are sold",
+      "a government department",
+      "a branch of foreign trade"
+    ],
+    "answer": "an individual or group engaged in production"
+  },
+  {
+    "id": 47,
+    "topic": "FIRMS AND INDUSTRY",
+    "question": "An industry is made up of",
+    "options": [
+      "a group of firms producing similar goods",
+      "a single producer of many goods",
+      "firms producing unrelated products",
+      "all businesses in a country"
+    ],
+    "answer": "a group of firms producing similar goods"
+  },
+  {
+    "id": 48,
+    "topic": "FIRMS AND INDUSTRY",
+    "question": "When two or more firms producing similar goods join together, it is called",
+    "options": ["merger", "cartel", "integration", "monopoly"],
+    "answer": "merger"
+  },
+  {
+    "id": 49,
+    "topic": "FIRMS AND INDUSTRY",
+    "question": "Which of the following is NOT a reason for firms joining together?",
+    "options": [
+      "To increase competition",
+      "To enjoy economies of scale",
+      "To control market share",
+      "To reduce costs"
+    ],
+    "answer": "To increase competition"
+  },
+  {
+    "id": 50,
+    "topic": "FIRMS AND INDUSTRY",
+    "question": "A collection of firms producing identical goods is known as",
+    "options": ["an industry", "a market", "a monopoly", "a company"],
+    "answer": "an industry"
+  },
+  {
+    "id": 51,
+    "topic": "SOLE PROPRIETORSHIP",
+    "examStyle": "WAEC",
+    "question": "Which of the following best describes a sole proprietorship?",
+    "options": [
+      "A business owned and managed by one person",
+      "A business owned by two or more partners",
+      "A company with limited liability",
+      "A cooperative society"
+    ],
+    "answer": "A business owned and managed by one person"
+  },
+  {
+    "id": 52,
+    "topic": "SOLE PROPRIETORSHIP",
+    "examStyle": "JAMB",
+    "question": "The major disadvantage of a sole proprietorship is that the owner",
+    "options": [
+      "bears all risks and losses alone",
+      "shares profit with others",
+      "cannot employ workers",
+      "pays no tax"
+    ],
+    "answer": "bears all risks and losses alone"
+  },
+  {
+    "id": 53,
+    "topic": "SOLE PROPRIETORSHIP",
+    "examStyle": "NECO",
+    "question": "Which of the following is NOT a feature of a sole proprietorship?",
+    "options": [
+      "Unlimited liability",
+      "Separate legal existence",
+      "Owner controls all decisions",
+      "Small scale operation"
+    ],
+    "answer": "Separate legal existence"
+  },
+  {
+    "id": 54,
+    "topic": "SOLE PROPRIETORSHIP",
+    "examStyle": "WAEC",
+    "question": "A sole trader can raise additional capital by",
+    "options": [
+      "borrowing from financial institutions",
+      "selling shares to the public",
+      "inviting new partners",
+      "merging with another firm"
+    ],
+    "answer": "borrowing from financial institutions"
+  },
+  {
+    "id": 55,
+    "topic": "SOLE PROPRIETORSHIP",
+    "examStyle": "JAMB",
+    "question": "Which of the following best explains why a sole trader finds it difficult to expand?",
+    "options": [
+      "Limited capital base",
+      "Government interference",
+      "Lack of accounting skills",
+      "Absence of competition"
+    ],
+    "answer": "Limited capital base"
+  },
+  {
+    "id": 56,
+    "topic": "PARTNERSHIP",
+    "examStyle": "WAEC",
+    "question": "A partnership is formed by",
+    "options": [
+      "two to twenty persons in ordinary business",
+      "only one person managing a business",
+      "a group of shareholders",
+      "government decree"
+    ],
+    "answer": "two to twenty persons in ordinary business"
+  },
+  {
+    "id": 57,
+    "topic": "PARTNERSHIP",
+    "examStyle": "NECO",
+    "question": "Which of the following is NOT a feature of a partnership?",
+    "options": [
+      "Unlimited liability for partners",
+      "Shared profits and losses",
+      "Separate legal entity",
+      "Mutual agency among partners"
+    ],
+    "answer": "Separate legal entity"
+  },
+  {
+    "id": 58,
+    "topic": "PARTNERSHIP",
+    "examStyle": "JAMB",
+    "question": "A partner who takes no active part in the running of the business but contributes capital is a",
+    "options": [
+      "dormant partner",
+      "general partner",
+      "active partner",
+      "nominal partner"
+    ],
+    "answer": "dormant partner"
+  },
+  {
+    "id": 59,
+    "topic": "PARTNERSHIP",
+    "examStyle": "WAEC",
+    "question": "Which of the following documents governs the relationship among partners?",
+    "options": [
+      "Deed of partnership",
+      "Memorandum of association",
+      "Certificate of incorporation",
+      "Articles of association"
+    ],
+    "answer": "Deed of partnership"
+  },
+  {
+    "id": 60,
+    "topic": "PARTNERSHIP",
+    "examStyle": "JAMB",
+    "question": "One of the advantages of partnership over sole proprietorship is that it allows",
+    "options": [
+      "pooling of resources and skills",
+      "absolute control by one person",
+      "unlimited liability for all partners",
+      "less capital investment"
+    ],
+    "answer": "pooling of resources and skills"
+  },
+  {
+    "id": 61,
+    "topic": "PRIVATE LIMITED LIABILITY COMPANIES",
+    "examStyle": "WAEC",
+    "question": "A private limited liability company can have a maximum of how many shareholders?",
+    "options": ["50", "20", "100", "Unlimited"],
+    "answer": "50"
+  },
+  {
+    "id": 62,
+    "topic": "PRIVATE LIMITED LIABILITY COMPANIES",
+    "examStyle": "NECO",
+    "question": "Which of the following best describes a private limited company?",
+    "options": [
+      "It restricts share transfer to the public",
+      "It sells shares freely to the public",
+      "It is owned by government",
+      "It operates under unlimited liability"
+    ],
+    "answer": "It restricts share transfer to the public"
+  },
+  {
+    "id": 63,
+    "topic": "PRIVATE LIMITED LIABILITY COMPANIES",
+    "examStyle": "JAMB",
+    "question": "The owners of a private limited liability company are called",
+    "options": ["shareholders", "partners", "members of parliament", "directors only"],
+    "answer": "shareholders"
+  },
+  {
+    "id": 64,
+    "topic": "PRIVATE LIMITED LIABILITY COMPANIES",
+    "examStyle": "WAEC",
+    "question": "Which document defines the relationship between a company and outsiders?",
+    "options": [
+      "Memorandum of Association",
+      "Articles of Association",
+      "Deed of Partnership",
+      "Prospectus"
+    ],
+    "answer": "Memorandum of Association"
+  },
+  {
+    "id": 65,
+    "topic": "PRIVATE LIMITED LIABILITY COMPANIES",
+    "examStyle": "JAMB",
+    "question": "A key advantage of a private limited company is that shareholders have",
+    "options": [
+      "limited liability",
+      "direct management control",
+      "unlimited liability",
+      "no voting rights"
+    ],
+    "answer": "limited liability"
+  },
+  {
+    "id": 66,
+    "topic": "PUBLIC LIMITED LIABILITY COMPANIES",
+    "examStyle": "WAEC",
+    "question": "A public limited company must have a minimum of how many shareholders?",
+    "options": ["7", "2", "10", "20"],
+    "answer": "7"
+  },
+  {
+    "id": 67,
+    "topic": "PUBLIC LIMITED LIABILITY COMPANIES",
+    "examStyle": "JAMB",
+    "question": "Which of the following is a distinguishing feature of a public limited company?",
+    "options": [
+      "Shares are freely transferable on the stock exchange",
+      "Members have unlimited liability",
+      "It cannot raise funds from the public",
+      "It is owned by a single individual"
+    ],
+    "answer": "Shares are freely transferable on the stock exchange"
+  },
+  {
+    "id": 68,
+    "topic": "PUBLIC LIMITED LIABILITY COMPANIES",
+    "examStyle": "NECO",
+    "question": "Which document invites the public to subscribe for shares?",
+    "options": [
+      "Prospectus",
+      "Memorandum of Association",
+      "Articles of Association",
+      "Certificate of Incorporation"
+    ],
+    "answer": "Prospectus"
+  },
+  {
+    "id": 69,
+    "topic": "PUBLIC LIMITED LIABILITY COMPANIES",
+    "examStyle": "WAEC",
+    "question": "The day-to-day management of a public limited company is handled by the",
+    "options": [
+      "board of directors",
+      "shareholders",
+      "company secretary",
+      "auditors"
+    ],
+    "answer": "board of directors"
+  },
+  {
+    "id": 70,
+    "topic": "PUBLIC LIMITED LIABILITY COMPANIES",
+    "examStyle": "JAMB",
+    "question": "Which of the following is NOT a feature of a public limited company?",
+    "options": [
+      "Unlimited number of shareholders",
+      "Restricted share transfer",
+      "Limited liability",
+      "Public quotation of shares"
+    ],
+    "answer": "Restricted share transfer"
+  },
+  {
+    "id": 71,
+    "topic": "SHARES, CAPITAL AND DEBENTURES",
+    "examStyle": "WAEC",
+    "question": "Shares represent",
+    "options": [
+      "ownership in a company",
+      "a loan to the government",
+      "a form of taxation",
+      "a type of bond"
+    ],
+    "answer": "ownership in a company"
+  },
+  {
+    "id": 72,
+    "topic": "SHARES, CAPITAL AND DEBENTURES",
+    "examStyle": "NECO",
+    "question": "Debentures differ from shares in that debenture holders",
+    "options": [
+      "receive fixed interest regardless of profit",
+      "own a part of the company",
+      "vote at general meetings",
+      "share in residual profits"
+    ],
+    "answer": "receive fixed interest regardless of profit"
+  },
+  {
+    "id": 73,
+    "topic": "SHARES, CAPITAL AND DEBENTURES",
+    "examStyle": "JAMB",
+    "question": "A company’s issued capital refers to",
+    "options": [
+      "the total value of shares actually sold to shareholders",
+      "the money borrowed from banks",
+      "capital invested by the government",
+      "profits retained in the business"
+    ],
+    "answer": "the total value of shares actually sold to shareholders"
+  },
+  {
+    "id": 74,
+    "topic": "SHARES, CAPITAL AND DEBENTURES",
+    "examStyle": "WAEC",
+    "question": "Preference shares differ from ordinary shares because they",
+    "options": [
+      "receive fixed dividends before ordinary shareholders",
+      "have voting rights",
+      "bear unlimited liability",
+      "cannot be traded"
+    ],
+    "answer": "receive fixed dividends before ordinary shareholders"
+  },
+  {
+    "id": 75,
+    "topic": "SHARES, CAPITAL AND DEBENTURES",
+    "examStyle": "JAMB",
+    "question": "The term 'capital' in a company refers to",
+    "options": [
+      "funds raised for starting and running the business",
+      "the total value of goods sold",
+      "government subsidies",
+      "retained earnings only"
+    ],
+    "answer": "funds raised for starting and running the business"
+  },
+  {
+    "id": 76,
+    "topic": "POPULATION DETERMINANTS",
+    "examStyle": "WAEC",
+    "question": "Population growth is mainly influenced by",
+    "options": [
+      "birth rate, death rate, and migration",
+      "climate alone",
+      "level of education only",
+      "government policies only"
+    ],
+    "answer": "birth rate, death rate, and migration"
+  },
+  {
+    "id": 77,
+    "topic": "POPULATION DETERMINANTS",
+    "examStyle": "NECO",
+    "question": "Which of the following is a factor that affects fertility rates?",
+    "options": [
+      "Education of women",
+      "Type of government",
+      "Climate change",
+      "Level of urbanization only"
+    ],
+    "answer": "Education of women"
+  },
+  {
+    "id": 78,
+    "topic": "POPULATION DETERMINANTS",
+    "examStyle": "JAMB",
+    "question": "Migration affects population by",
+    "options": [
+      "changing the number of people in an area",
+      "altering the weather",
+      "increasing productivity automatically",
+      "affecting only fertility"
+    ],
+    "answer": "changing the number of people in an area"
+  },
+  {
+    "id": 79,
+    "topic": "POPULATION DETERMINANTS",
+    "examStyle": "WAEC",
+    "question": "A high death rate is usually associated with",
+    "options": [
+      "poor health care and nutrition",
+      "high literacy rate",
+      "rapid industrialization",
+      "urbanization"
+    ],
+    "answer": "poor health care and nutrition"
+  },
+  {
+    "id": 80,
+    "topic": "POPULATION DETERMINANTS",
+    "examStyle": "JAMB",
+    "question": "Which of the following reduces natural population increase?",
+    "options": [
+      "High mortality",
+      "High birth rate",
+      "Immigration",
+      "Fertility treatment"
+    ],
+    "answer": "High mortality"
+  },
+  {
+    "id": 81,
+    "topic": "POPULATION THEORIES",
+    "examStyle": "WAEC",
+    "question": "Malthusian theory of population states that population grows",
+    "options": [
+      "geometrically while food supply grows arithmetically",
+      "arithmetically while food supply grows geometrically",
+      "at the same rate as food supply",
+      "independently of food supply"
+    ],
+    "answer": "geometrically while food supply grows arithmetically"
+  },
+  {
+    "id": 82,
+    "topic": "POPULATION THEORIES",
+    "examStyle": "NECO",
+    "question": "According to Malthus, population control can be achieved through",
+    "options": [
+      "moral restraint, famine, and disease",
+      "government subsidies",
+      "industrialization",
+      "education alone"
+    ],
+    "answer": "moral restraint, famine, and disease"
+  },
+  {
+    "id": 83,
+    "topic": "POPULATION THEORIES",
+    "examStyle": "JAMB",
+    "question": "The optimum population theory suggests that",
+    "options": [
+      "there is an ideal population size for maximum efficiency",
+      "population should always be minimized",
+      "population has no effect on development",
+      "high population always benefits the economy"
+    ],
+    "answer": "there is an ideal population size for maximum efficiency"
+  },
+  {
+    "id": 84,
+    "topic": "POPULATION THEORIES",
+    "examStyle": "WAEC",
+    "question": "Which of the following is a criticism of Malthus’ theory?",
+    "options": [
+      "It underestimates technological advances in food production",
+      "It ignores the effect of fertility",
+      "It overestimates mortality",
+      "It advocates uncontrolled population growth"
+    ],
+    "answer": "It underestimates technological advances in food production"
+  },
+  {
+    "id": 85,
+    "topic": "POPULATION THEORIES",
+    "examStyle": "JAMB",
+    "question": "Demographic transition theory links population growth to",
+    "options": [
+      "stages of economic development",
+      "climate change",
+      "government policies only",
+      "war and famine alone"
+    ],
+    "answer": "stages of economic development"
+  },
+  {
+    "id": 86,
+    "topic": "POPULATION DISTRIBUTION",
+    "examStyle": "WAEC",
+    "question": "Population distribution refers to",
+    "options": [
+      "the spread of people across a region",
+      "the number of children born",
+      "total population growth",
+      "government population policies"
+    ],
+    "answer": "the spread of people across a region"
+  },
+  {
+    "id": 87,
+    "topic": "POPULATION DISTRIBUTION",
+    "examStyle": "NECO",
+    "question": "Which factor most affects population distribution?",
+    "options": [
+      "availability of resources",
+      "political ideologies",
+      "historical population theories",
+      "national income only"
+    ],
+    "answer": "availability of resources"
+  },
+  {
+    "id": 88,
+    "topic": "POPULATION DISTRIBUTION",
+    "examStyle": "JAMB",
+    "question": "High population density is usually found in areas with",
+    "options": [
+      "fertile land and economic opportunities",
+      "harsh deserts",
+      "mountainous regions",
+      "remote islands"
+    ],
+    "answer": "fertile land and economic opportunities"
+  },
+  {
+    "id": 89,
+    "topic": "POPULATION DISTRIBUTION",
+    "examStyle": "WAEC",
+    "question": "Uneven population distribution can lead to",
+    "options": [
+      "regional development imbalances",
+      "equal access to resources",
+      "reduced urbanization",
+      "improved social services"
+    ],
+    "answer": "regional development imbalances"
+  },
+  {
+    "id": 90,
+    "topic": "POPULATION DISTRIBUTION",
+    "examStyle": "JAMB",
+    "question": "Sparse population is commonly found in",
+    "options": [
+      "deserts and arid regions",
+      "river valleys",
+      "coastal plains",
+      "fertile agricultural areas"
+    ],
+    "answer": "deserts and arid regions"
+  },
+  {
+    "id": 91,
+    "topic": "POPULATION CENSUS",
+    "examStyle": "WAEC",
+    "question": "A population census is conducted to",
+    "options": [
+      "collect data on the number and characteristics of people",
+      "measure national income",
+      "assess agricultural output",
+      "study industrial productivity"
+    ],
+    "answer": "collect data on the number and characteristics of people"
+  },
+  {
+    "id": 92,
+    "topic": "POPULATION CENSUS",
+    "examStyle": "NECO",
+    "question": "Which of the following is a major use of census data?",
+    "options": [
+      "Planning government policies and services",
+      "Determining weather patterns",
+      "Regulating stock market activities",
+      "Forecasting geological changes"
+    ],
+    "answer": "Planning government policies and services"
+  },
+  {
+    "id": 93,
+    "topic": "POPULATION CENSUS",
+    "examStyle": "JAMB",
+    "question": "A decennial census means",
+    "options": [
+      "it is conducted every ten years",
+      "it counts only adults",
+      "it focuses on urban populations",
+      "it is done every five years"
+    ],
+    "answer": "it is conducted every ten years"
+  },
+  {
+    "id": 94,
+    "topic": "POPULATION CENSUS",
+    "examStyle": "WAEC",
+    "question": "Which of the following challenges is common in conducting a census?",
+    "options": [
+      "Undercounting or overcounting population",
+      "Measuring rainfall accurately",
+      "Tracking industrial output",
+      "Evaluating GDP"
+    ],
+    "answer": "Undercounting or overcounting population"
+  },
+  {
+    "id": 95,
+    "topic": "POPULATION CENSUS",
+    "examStyle": "JAMB",
+    "question": "Census data helps governments to",
+    "options": [
+      "allocate resources equitably",
+      "control population growth directly",
+      "determine the exact GDP",
+      "regulate private businesses"
+    ],
+    "answer": "allocate resources equitably"
+  },
+  {
+    "id": 96,
+    "topic": "LABOUR MARKET",
+    "examStyle": "WAEC",
+    "question": "The labour market refers to",
+    "options": [
+      "the supply and demand for labour services",
+      "places where goods are sold",
+      "areas for agricultural activities",
+      "stock exchanges"
+    ],
+    "answer": "the supply and demand for labour services"
+  },
+  {
+    "id": 97,
+    "topic": "LABOUR MARKET",
+    "examStyle": "NECO",
+    "question": "Which factor influences the demand for labour?",
+    "options": [
+      "Level of production",
+      "Population distribution",
+      "Government policies on taxes",
+      "Educational curriculum"
+    ],
+    "answer": "Level of production"
+  },
+  {
+    "id": 98,
+    "topic": "LABOUR MARKET",
+    "examStyle": "JAMB",
+    "question": "Labour supply is affected by",
+    "options": [
+      "wage rates and working conditions",
+      "price of commodities",
+      "interest rates",
+      "government spending on roads"
+    ],
+    "answer": "wage rates and working conditions"
+  },
+  {
+    "id": 99,
+    "topic": "LABOUR MARKET",
+    "examStyle": "WAEC",
+    "question": "Unemployment occurs when",
+    "options": [
+      "people willing to work cannot find jobs",
+      "all workers are fully employed",
+      "wages are too high",
+      "labour demand equals labour supply"
+    ],
+    "answer": "people willing to work cannot find jobs"
+  },
+  {
+    "id": 100,
+    "topic": "LABOUR MARKET",
+    "examStyle": "JAMB",
+    "question": "Which of the following can improve the labour market?",
+    "options": [
+      "Skill development and training",
+      "Increased taxes on goods",
+      "Limiting population growth",
+      "Reducing agricultural production"
+    ],
+    "answer": "Skill development and training"
+  },
+  {
+    "id": 101,
+    "topic": "AGRICULTURE",
+    "examStyle": "WAEC",
+    "question": "Agriculture can best be described as",
+    "options": [
+      "the practice of cultivating soil and rearing animals",
+      "the study of industrial production",
+      "trading in imported goods",
+      "construction of roads and bridges"
+    ],
+    "answer": "the practice of cultivating soil and rearing animals"
+  },
+  {
+    "id": 102,
+    "topic": "AGRICULTURE",
+    "examStyle": "NECO",
+    "question": "Which of the following is a cash crop in Nigeria?",
+    "options": ["Cocoa", "Cassava", "Maize", "Yam"],
+    "answer": "Cocoa"
+  },
+  {
+    "id": 103,
+    "topic": "AGRICULTURE",
+    "examStyle": "JAMB",
+    "question": "Subsistence farming is characterized by",
+    "options": [
+      "producing mainly for family consumption",
+      "large-scale commercial farming",
+      "export of cash crops",
+      "industrial processing of goods"
+    ],
+    "answer": "producing mainly for family consumption"
+  },
+  {
+    "id": 104,
+    "topic": "AGRICULTURE",
+    "examStyle": "WAEC",
+    "question": "Crop rotation helps to",
+    "options": [
+      "maintain soil fertility",
+      "increase pest infestation",
+      "reduce crop yield",
+      "increase soil erosion"
+    ],
+    "answer": "maintain soil fertility"
+  },
+  {
+    "id": 105,
+    "topic": "AGRICULTURE",
+    "examStyle": "NECO",
+    "question": "Irrigation is mainly used to",
+    "options": [
+      "provide water to crops in dry periods",
+      "improve soil texture",
+      "control pests",
+      "increase mechanization"
+    ],
+    "answer": "provide water to crops in dry periods"
+  },
+  {
+    "id": 106,
+    "topic": "MONEY (MEANING, CHARACTERISTICS, FUNCTIONS)",
+    "examStyle": "WAEC",
+    "question": "Money is primarily used as a",
+    "options": [
+      "medium of exchange",
+      "tool for farming",
+      "source of labor",
+      "method of transportation"
+    ],
+    "answer": "medium of exchange"
+  },
+  {
+    "id": 107,
+    "topic": "MONEY (MEANING, CHARACTERISTICS, FUNCTIONS)",
+    "examStyle": "NECO",
+    "question": "Which of the following is NOT a characteristic of money?",
+    "options": [
+      "Durability",
+      "Portability",
+      "Divisibility",
+      "Edibility"
+    ],
+    "answer": "Edibility"
+  },
+  {
+    "id": 108,
+    "topic": "MONEY (MEANING, CHARACTERISTICS, FUNCTIONS)",
+    "examStyle": "JAMB",
+    "question": "The main functions of money include",
+    "options": [
+      "medium of exchange, store of value, unit of account",
+      "industrial output, labor measurement, taxation",
+      "transportation, communication, production",
+      "saving, borrowing, lending only"
+    ],
+    "answer": "medium of exchange, store of value, unit of account"
+  },
+  {
+    "id": 109,
+    "topic": "MONEY (MEANING, CHARACTERISTICS, FUNCTIONS)",
+    "examStyle": "WAEC",
+    "question": "Fiat money derives its value from",
+    "options": [
+      "government declaration",
+      "intrinsic value of the material",
+      "weight of gold backing",
+      "labor used in production"
+    ],
+    "answer": "government declaration"
+  },
+  {
+    "id": 110,
+    "topic": "MONEY (MEANING, CHARACTERISTICS, FUNCTIONS)",
+    "examStyle": "NECO",
+    "question": "A good money should be",
+    "options": [
+      "durable, divisible, portable, and acceptable",
+      "heavy, perishable, and scarce",
+      "non-portable and edible",
+      "difficult to carry and consume"
+    ],
+    "answer": "durable, divisible, portable, and acceptable"
+  },
+  {
+    "id": 111,
+    "topic": "CONCEPT OF DEMAND AND SUPPLY",
+    "examStyle": "WAEC",
+    "question": "The law of demand states that, ceteris paribus, when the price of a good rises, the quantity demanded",
+    "options": [
+      "falls",
+      "rises",
+      "remains the same",
+      "fluctuates randomly"
+    ],
+    "answer": "falls"
+  },
+  {
+    "id": 112,
+    "topic": "CONCEPT OF DEMAND AND SUPPLY",
+    "examStyle": "NECO",
+    "question": "A shift in the demand curve can occur due to changes in",
+    "options": [
+      "income, taste, population, and prices of related goods",
+      "cost of production only",
+      "technology only",
+      "price of the good itself"
+    ],
+    "answer": "income, taste, population, and prices of related goods"
+  },
+  {
+    "id": 113,
+    "topic": "CONCEPT OF DEMAND AND SUPPLY",
+    "examStyle": "JAMB",
+    "question": "The equilibrium price is achieved when",
+    "options": [
+      "quantity demanded equals quantity supplied",
+      "demand is greater than supply",
+      "supply is greater than demand",
+      "government sets the price"
+    ],
+    "answer": "quantity demanded equals quantity supplied"
+  },
+  {
+    "id": 114,
+    "topic": "CONCEPT OF DEMAND AND SUPPLY",
+    "examStyle": "WAEC",
+    "question": "Excess supply occurs when",
+    "options": [
+      "price is above equilibrium",
+      "price is below equilibrium",
+      "demand equals supply",
+      "supply is perfectly inelastic"
+    ],
+    "answer": "price is above equilibrium"
+  },
+  {
+    "id": 115,
+    "topic": "CONCEPT OF DEMAND AND SUPPLY",
+    "examStyle": "NECO",
+    "question": "Price elasticity of demand measures",
+    "options": [
+      "responsiveness of quantity demanded to changes in price",
+      "change in supply over time",
+      "government control of prices",
+      "production efficiency"
+    ],
+    "answer": "responsiveness of quantity demanded to changes in price"
+  },
+  {
+    "id": 116,
+    "topic": "PRODUCTION POSSIBILITY CURVE",
+    "examStyle": "WAEC",
+    "question": "A production possibility curve shows the maximum combination of two goods that can be produced when resources are fully employed and technology is fixed. True or False?",
+    "options": ["True", "False"],
+    "answer": "True"
+  },
+  {
+    "id": 117,
+    "topic": "PRODUCTION POSSIBILITY CURVE",
+    "examStyle": "NECO",
+    "question": "A point inside the production possibility curve indicates",
+    "options": [
+      "inefficient use of resources",
+      "efficient production",
+      "unattainable production",
+      "maximum output"
+    ],
+    "answer": "inefficient use of resources"
+  },
+  {
+    "id": 118,
+    "topic": "PRODUCTION POSSIBILITY CURVE",
+    "examStyle": "JAMB",
+    "question": "Economic growth is represented on the PPC by",
+    "options": [
+      "an outward shift of the curve",
+      "a movement along the curve",
+      "a point inside the curve",
+      "a point outside the curve"
+    ],
+    "answer": "an outward shift of the curve"
+  },
+  {
+    "id": 119,
+    "topic": "PRODUCTION POSSIBILITY CURVE",
+    "examStyle": "WAEC",
+    "question": "Opportunity cost on a PPC is represented by",
+    "options": [
+      "the amount of one good sacrificed to produce more of the other",
+      "total production of both goods",
+      "resources that remain unused",
+      "income spent on consumption"
+    ],
+    "answer": "the amount of one good sacrificed to produce more of the other"
+  },
+  {
+    "id": 120,
+    "topic": "PRODUCTION POSSIBILITY CURVE",
+    "examStyle": "NECO",
+    "question": "A point outside the PPC represents",
+    "options": [
+      "unattainable production with current resources",
+      "inefficient production",
+      "efficient production",
+      "reduced opportunity cost"
+    ],
+    "answer": "unattainable production with current resources"
+  },
+  {
+    "id": 121,
+    "topic": "COST & REVENUE CONCEPTS",
+    "examStyle": "WAEC",
+    "question": "Total cost is best described as",
+    "options": [
+      "the sum of fixed and variable costs",
+      "the cost of raw materials only",
+      "the wages of workers only",
+      "the selling price of a product"
+    ],
+    "answer": "the sum of fixed and variable costs"
+  },
+  {
+    "id": 122,
+    "topic": "COST & REVENUE CONCEPTS",
+    "examStyle": "NECO",
+    "question": "Marginal cost refers to",
+    "options": [
+      "the cost of producing one additional unit of output",
+      "the total cost divided by output",
+      "the fixed cost of production",
+      "the variable cost per unit"
+    ],
+    "answer": "the cost of producing one additional unit of output"
+  },
+  {
+    "id": 123,
+    "topic": "COST & REVENUE CONCEPTS",
+    "examStyle": "JAMB",
+    "question": "Average revenue is calculated by",
+    "options": [
+      "dividing total revenue by quantity sold",
+      "subtracting total cost from total revenue",
+      "adding fixed and variable cost",
+      "multiplying price by quantity demanded"
+    ],
+    "answer": "dividing total revenue by quantity sold"
+  },
+  {
+    "id": 124,
+    "topic": "COST & REVENUE CONCEPTS",
+    "examStyle": "WAEC",
+    "question": "When total revenue equals total cost, the firm is making",
+    "options": ["normal profit", "loss", "supernormal profit", "break-even"],
+    "answer": "break-even"
+  },
+  {
+    "id": 125,
+    "topic": "COST & REVENUE CONCEPTS",
+    "examStyle": "NECO",
+    "question": "Which of the following is a variable cost?",
+    "options": ["Raw materials", "Rent", "Depreciation", "Insurance"],
+    "answer": "Raw materials"
+  },
+  {
+    "id": 126,
+    "topic": "TYPES OF ECONOMIC SYSTEMS",
+    "examStyle": "WAEC",
+    "question": "A command economy is characterized by",
+    "options": [
+      "government control of resources and production",
+      "private ownership and free market forces",
+      "equal sharing of wealth among all citizens",
+      "production based on individual preference"
+    ],
+    "answer": "government control of resources and production"
+  },
+  {
+    "id": 127,
+    "topic": "TYPES OF ECONOMIC SYSTEMS",
+    "examStyle": "NECO",
+    "question": "Which type of economic system relies mainly on tradition and customs?",
+    "options": ["Traditional economy", "Market economy", "Mixed economy", "Command economy"],
+    "answer": "Traditional economy"
+  },
+  {
+    "id": 128,
+    "topic": "TYPES OF ECONOMIC SYSTEMS",
+    "examStyle": "JAMB",
+    "question": "A mixed economy combines",
+    "options": [
+      "elements of both government control and private enterprise",
+      "complete government ownership of resources",
+      "entirely free market forces",
+      "traditional methods of production only"
+    ],
+    "answer": "elements of both government control and private enterprise"
+  },
+  {
+    "id": 129,
+    "topic": "TYPES OF ECONOMIC SYSTEMS",
+    "examStyle": "WAEC",
+    "question": "Which economy allows individuals to make most economic decisions?",
+    "options": ["Market economy", "Command economy", "Traditional economy", "Mixed economy"],
+    "answer": "Market economy"
+  },
+  {
+    "id": 130,
+    "topic": "TYPES OF ECONOMIC SYSTEMS",
+    "examStyle": "NECO",
+    "question": "In which economic system does government intervene to correct market failures?",
+    "options": ["Mixed economy", "Traditional economy", "Market economy", "Command economy"],
+    "answer": "Mixed economy"
+  },
+  {
+    "id": 131,
+    "topic": "FINANCIAL INSTITUTIONS",
+    "examStyle": "WAEC",
+    "question": "Which of the following is a primary function of a commercial bank?",
+    "options": [
+      "Accepting deposits and granting loans",
+      "Regulating monetary policy",
+      "Issuing currency notes",
+      "Providing free education"
+    ],
+    "answer": "Accepting deposits and granting loans"
+  },
+  {
+    "id": 132,
+    "topic": "FINANCIAL INSTITUTIONS",
+    "examStyle": "NECO",
+    "question": "The central bank of a country mainly serves to",
+    "options": [
+      "control money supply and issue currency",
+      "provide retail banking services to the public",
+      "invest in stock markets",
+      "manage agricultural policies"
+    ],
+    "answer": "control money supply and issue currency"
+  },
+  {
+    "id": 133,
+    "topic": "FINANCIAL INSTITUTIONS",
+    "examStyle": "JAMB",
+    "question": "Microfinance banks are primarily established to",
+    "options": [
+      "provide small loans to low-income earners",
+      "offer high-interest corporate loans",
+      "invest in foreign exchange markets",
+      "control commercial bank activities"
+    ],
+    "answer": "provide small loans to low-income earners"
+  },
+  {
+    "id": 134,
+    "topic": "FINANCIAL INSTITUTIONS",
+    "examStyle": "WAEC",
+    "question": "A development bank mainly provides",
+    "options": [
+      "long-term finance for industrial and infrastructural projects",
+      "short-term loans to consumers",
+      "savings accounts for students",
+      "foreign exchange for tourists"
+    ],
+    "answer": "long-term finance for industrial and infrastructural projects"
+  },
+  {
+    "id": 135,
+    "topic": "FINANCIAL INSTITUTIONS",
+    "examStyle": "NECO",
+    "question": "Which institution primarily regulates commercial banks?",
+    "options": ["Central Bank", "Investment bank", "Microfinance bank", "Insurance company"],
+    "answer": "Central Bank"
+  },
+  {
+    "id": 136,
+    "topic": "UTILITY THEORY",
+    "examStyle": "WAEC",
+    "question": "Utility in economics refers to",
+    "options": [
+      "the satisfaction derived from consuming a good or service",
+      "the cost of producing a good",
+      "the price of a commodity in the market",
+      "government regulation of goods"
+    ],
+    "answer": "the satisfaction derived from consuming a good or service"
+  },
+  {
+    "id": 137,
+    "topic": "UTILITY THEORY",
+    "examStyle": "NECO",
+    "question": "Marginal utility is defined as",
+    "options": [
+      "the additional satisfaction from consuming one more unit of a good",
+      "total satisfaction obtained from all units consumed",
+      "the cost of producing an additional unit",
+      "the utility per unit price"
+    ],
+    "answer": "the additional satisfaction from consuming one more unit of a good"
+  },
+  {
+    "id": 138,
+    "topic": "UTILITY THEORY",
+    "examStyle": "JAMB",
+    "question": "Law of diminishing marginal utility states that",
+    "options": [
+      "marginal utility decreases as consumption increases",
+      "total utility always increases",
+      "satisfaction increases indefinitely",
+      "utility and consumption are unrelated"
+    ],
+    "answer": "marginal utility decreases as consumption increases"
+  },
+  {
+    "id": 139,
+    "topic": "UTILITY THEORY",
+    "examStyle": "WAEC",
+    "question": "If the price of a good falls, a rational consumer will",
+    "options": [
+      "consume more to maximize utility",
+      "consume less to save money",
+      "stop consuming the good",
+      "increase production"
+    ],
+    "answer": "consume more to maximize utility"
+  },
+  {
+    "id": 140,
+    "topic": "UTILITY THEORY",
+    "examStyle": "NECO",
+    "question": "Total utility is",
+    "options": [
+      "the sum of satisfaction from all units consumed",
+      "the utility from the first unit only",
+      "always equal to marginal utility",
+      "unrelated to consumption"
+    ],
+    "answer": "the sum of satisfaction from all units consumed"
+  },
+  {
+    "id": 141,
+    "topic": "PRICE DETERMINATION",
+    "examStyle": "WAEC",
+    "question": "The equilibrium price is the price at which",
+    "options": [
+      "quantity demanded equals quantity supplied",
+      "supply exceeds demand",
+      "demand exceeds supply",
+      "government sets the price"
+    ],
+    "answer": "quantity demanded equals quantity supplied"
+  },
+  {
+    "id": 142,
+    "topic": "PRICE DETERMINATION",
+    "examStyle": "NECO",
+    "question": "If the market price is above equilibrium, there will be",
+    "options": ["surplus", "shortage", "perfect balance", "excess demand"],
+    "answer": "surplus"
+  },
+  {
+    "id": 143,
+    "topic": "PRICE DETERMINATION",
+    "examStyle": "JAMB",
+    "question": "A shortage in the market occurs when",
+    "options": [
+      "quantity demanded exceeds quantity supplied",
+      "quantity supplied exceeds quantity demanded",
+      "market is at equilibrium",
+      "government intervenes"
+    ],
+    "answer": "quantity demanded exceeds quantity supplied"
+  },
+  {
+    "id": 144,
+    "topic": "PRICE DETERMINATION",
+    "examStyle": "WAEC",
+    "question": "Price mechanism helps to",
+    "options": [
+      "allocate resources efficiently",
+      "control production only",
+      "fix wages",
+      "regulate government spending"
+    ],
+    "answer": "allocate resources efficiently"
+  },
+  {
+    "id": 145,
+    "topic": "PRICE DETERMINATION",
+    "examStyle": "NECO",
+    "question": "When demand increases while supply remains constant, the price will",
+    "options": ["rise", "fall", "remain unchanged", "become zero"],
+    "answer": "rise"
+  },
+  {
+    "id": 146,
+    "topic": "MARKET STRUCTURES",
+    "examStyle": "WAEC",
+    "question": "A market structure with many sellers and identical products is called",
+    "options": ["perfect competition", "monopoly", "oligopoly", "monopolistic competition"],
+    "answer": "perfect competition"
+  },
+  {
+    "id": 147,
+    "topic": "MARKET STRUCTURES",
+    "examStyle": "NECO",
+    "question": "A single seller dominating the market represents",
+    "options": ["monopoly", "oligopoly", "perfect competition", "monopolistic competition"],
+    "answer": "monopoly"
+  },
+  {
+    "id": 148,
+    "topic": "MARKET STRUCTURES",
+    "examStyle": "JAMB",
+    "question": "An oligopoly is characterized by",
+    "options": [
+      "a few sellers controlling the market",
+      "many sellers and identical products",
+      "one seller dominating the market",
+      "free entry and exit of firms"
+    ],
+    "answer": "a few sellers controlling the market"
+  },
+  {
+    "id": 149,
+    "topic": "MARKET STRUCTURES",
+    "examStyle": "WAEC",
+    "question": "Monopolistic competition is identified by",
+    "options": [
+      "many sellers offering differentiated products",
+      "a single seller dominating the market",
+      "homogeneous products and few firms",
+      "government regulation of prices"
+    ],
+    "answer": "many sellers offering differentiated products"
+  },
+  {
+    "id": 150,
+    "topic": "MARKET STRUCTURES",
+    "examStyle": "NECO",
+    "question": "Price-making ability is highest in which market structure?",
+    "options": ["monopoly", "perfect competition", "oligopoly", "monopolistic competition"],
+    "answer": "monopoly"
+  },
+  {
+    "id": 151,
+    "topic": "LOCATION AND LOCALIZATION OF INDUSTRIES",
+    "examStyle": "WAEC",
+    "question": "Industrial location refers to",
+    "options": [
+      "the geographical site where industries are established",
+      "the size of a factory",
+      "the type of machinery used",
+      "the number of employees"
+    ],
+    "answer": "the geographical site where industries are established"
+  },
+  {
+    "id": 152,
+    "topic": "LOCATION AND LOCALIZATION OF INDUSTRIES",
+    "examStyle": "NECO",
+    "question": "Localization of industries occurs when",
+    "options": [
+      "similar industries cluster in one area",
+      "industries are spread across the country",
+      "industries are located near consumers only",
+      "industries move to rural areas"
+    ],
+    "answer": "similar industries cluster in one area"
+  },
+  {
+    "id": 153,
+    "topic": "LOCATION AND LOCALIZATION OF INDUSTRIES",
+    "examStyle": "JAMB",
+    "question": "Which factor primarily influences industrial location?",
+    "options": [
+      "Availability of raw materials",
+      "Color of the building",
+      "Employee preference",
+      "Government holidays"
+    ],
+    "answer": "Availability of raw materials"
+  },
+  {
+    "id": 154,
+    "topic": "FISCAL POLICY",
+    "examStyle": "WAEC",
+    "question": "Fiscal policy is concerned with",
+    "options": [
+      "government revenue and expenditure",
+      "supply of money",
+      "price controls only",
+      "private investment decisions"
+    ],
+    "answer": "government revenue and expenditure"
+  },
+  {
+    "id": 155,
+    "topic": "FISCAL POLICY",
+    "examStyle": "NECO",
+    "question": "An expansionary fiscal policy aims to",
+    "options": [
+      "increase government spending or reduce taxes",
+      "decrease government spending",
+      "increase interest rates",
+      "reduce consumption"
+    ],
+    "answer": "increase government spending or reduce taxes"
+  },
+  {
+    "id": 156,
+    "topic": "FISCAL POLICY",
+    "examStyle": "JAMB",
+    "question": "A contractionary fiscal policy is used to",
+    "options": [
+      "reduce inflation",
+      "increase employment",
+      "raise government debt",
+      "promote imports"
+    ],
+    "answer": "reduce inflation"
+  },
+  {
+    "id": 157,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "WAEC",
+    "question": "A balanced budget occurs when",
+    "options": [
+      "government revenue equals expenditure",
+      "expenditure exceeds revenue",
+      "revenue exceeds expenditure",
+      "taxes are zero"
+    ],
+    "answer": "government revenue equals expenditure"
+  },
+  {
+    "id": 158,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "NECO",
+    "question": "An unbalanced budget may be",
+    "options": [
+      "a deficit or a surplus",
+      "always a surplus",
+      "always a deficit",
+      "irrelevant to economic policy"
+    ],
+    "answer": "a deficit or a surplus"
+  },
+  {
+    "id": 159,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "JAMB",
+    "question": "A budget deficit occurs when",
+    "options": [
+      "government expenditure exceeds revenue",
+      "revenue equals expenditure",
+      "expenditure is zero",
+      "government revenue exceeds expenditure"
+    ],
+    "answer": "government expenditure exceeds revenue"
+  },
+  {
+    "id": 160,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "WAEC",
+    "question": "A budget surplus indicates",
+    "options": [
+      "government revenue exceeds expenditure",
+      "expenditure exceeds revenue",
+      "revenue equals expenditure",
+      "government borrows funds"
+    ],
+    "answer": "government revenue exceeds expenditure"
+  },
+  {
+    "id": 161,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "NECO",
+    "question": "Which of the following is a consequence of a budget deficit?",
+    "options": [
+      "Increased government borrowing",
+      "Reduced taxation",
+      "Lower interest rates",
+      "Decrease in imports"
+    ],
+    "answer": "Increased government borrowing"
+  },
+  {
+    "id": 162,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "JAMB",
+    "question": "A government may run a deficit budget to",
+    "options": [
+      "stimulate economic growth",
+      "reduce the money supply",
+      "increase taxes only",
+      "decrease production"
+    ],
+    "answer": "stimulate economic growth"
+  },
+  {
+    "id": 163,
+    "topic": "LOCATION AND LOCALIZATION OF INDUSTRIES",
+    "examStyle": "WAEC",
+    "question": "Which of the following is an advantage of industrial localization?",
+    "options": [
+      "Reduced transportation cost and shared services",
+      "Increased individual firm costs",
+      "Higher labour turnover",
+      "Greater administrative complexity"
+    ],
+    "answer": "Reduced transportation cost and shared services"
+  },
+  {
+    "id": 164,
+    "topic": "FISCAL POLICY",
+    "examStyle": "WAEC",
+    "question": "Government uses fiscal policy to",
+    "options": [
+      "influence the level of economic activity",
+      "control weather patterns",
+      "regulate foreign exchange only",
+      "set interest rates"
+    ],
+    "answer": "influence the level of economic activity"
+  },
+  {
+    "id": 165,
+    "topic": "BALANCED AND UNBALANCED BUDGET",
+    "examStyle": "WAEC",
+    "question": "Which of the following is an objective of a balanced budget?",
+    "options": [
+      "Maintain fiscal discipline",
+      "Encourage overspending",
+      "Increase inflation",
+      "Reduce exports"
+    ],
+    "answer": "Maintain fiscal discipline"
+  },
+  {
+    "id": 166,
+    "topic": "ELEMENTS OF NATIONAL INCOME ACCOUNTING",
+    "examStyle": "WAEC",
+    "question": "Which of the following is NOT included in the calculation of national income?",
+    "options": ["Transfer payments", "Wages", "Rent", "Interest"],
+    "answer": "Transfer payments"
+  },
+  {
+    "id": 167,
+    "topic": "ELEMENTS OF NATIONAL INCOME ACCOUNTING",
+    "examStyle": "NECO",
+    "question": "National income is best measured by",
+    "options": [
+      "the total value of goods and services produced in a country",
+      "the total population",
+      "government expenditure only",
+      "the money supply"
+    ],
+    "answer": "the total value of goods and services produced in a country"
+  },
+  {
+    "id": 168,
+    "topic": "ELEMENTS OF NATIONAL INCOME ACCOUNTING",
+    "examStyle": "JAMB",
+    "question": "GDP at factor cost refers to",
+    "options": [
+      "total value of output minus indirect taxes plus subsidies",
+      "total government spending",
+      "total imports and exports",
+      "net foreign investment"
+    ],
+    "answer": "total value of output minus indirect taxes plus subsidies"
+  },
+  {
+    "id": 169,
+    "topic": "ELEMENTS OF NATIONAL INCOME ACCOUNTING",
+    "examStyle": "WAEC",
+    "question": "Depreciation in national income accounting refers to",
+    "options": [
+      "the reduction in the value of capital goods",
+      "losses due to inflation",
+      "taxes paid to the government",
+      "interest on loans"
+    ],
+    "answer": "the reduction in the value of capital goods"
+  },
+  {
+    "id": 170,
+    "topic": "ELEMENTS OF NATIONAL INCOME ACCOUNTING",
+    "examStyle": "NECO",
+    "question": "Net National Product (NNP) is derived by",
+    "options": [
+      "subtracting depreciation from GNP",
+      "adding taxes to GDP",
+      "subtracting imports from exports",
+      "adding subsidies to national income"
+    ],
+    "answer": "subtracting depreciation from GNP"
+  },
+  {
+    "id": 171,
+    "topic": "INFLATION AND DEFLATION",
+    "examStyle": "WAEC",
+    "question": "Inflation is defined as",
+    "options": [
+      "a sustained increase in general price levels",
+      "a decrease in population",
+      "an increase in employment",
+      "an increase in productivity"
+    ],
+    "answer": "a sustained increase in general price levels"
+  },
+  {
+    "id": 172,
+    "topic": "INFLATION AND DEFLATION",
+    "examStyle": "NECO",
+    "question": "Deflation occurs when",
+    "options": [
+      "prices of goods and services fall",
+      "government increases spending",
+      "money supply increases rapidly",
+      "unemployment rises"
+    ],
+    "answer": "prices of goods and services fall"
+  },
+  {
+    "id": 173,
+    "topic": "INFLATION AND DEFLATION",
+    "examStyle": "JAMB",
+    "question": "Hyperinflation refers to",
+    "options": [
+      "extremely rapid and out-of-control price increases",
+      "a mild increase in price levels",
+      "decrease in population",
+      "government budget surplus"
+    ],
+    "answer": "extremely rapid and out-of-control price increases"
+  },
+  {
+    "id": 174,
+    "topic": "INFLATION AND DEFLATION",
+    "examStyle": "WAEC",
+    "question": "A major cause of demand-pull inflation is",
+    "options": [
+      "excessive demand over supply",
+      "high unemployment",
+      "decline in money supply",
+      "decrease in production costs"
+    ],
+    "answer": "excessive demand over supply"
+  },
+  {
+    "id": 175,
+    "topic": "INFLATION AND DEFLATION",
+    "examStyle": "NECO",
+    "question": "Cost-push inflation occurs when",
+    "options": [
+      "production costs rise leading to higher prices",
+      "demand falls",
+      "exports increase",
+      "money supply decreases"
+    ],
+    "answer": "production costs rise leading to higher prices"
+  },
+  {
+    "id": 176,
+    "topic": "INTERNATIONAL TRADE",
+    "examStyle": "WAEC",
+    "question": "International trade refers to",
+    "options": [
+      "exchange of goods and services between countries",
+      "trade within a local market",
+      "government borrowing",
+      "domestic production only"
+    ],
+    "answer": "exchange of goods and services between countries"
+  },
+  {
+    "id": 177,
+    "topic": "INTERNATIONAL TRADE",
+    "examStyle": "NECO",
+    "question": "An example of an export is",
+    "options": [
+      "crude oil sold to another country",
+      "rice sold within Nigeria",
+      "government bonds",
+      "foreign aid received"
+    ],
+    "answer": "crude oil sold to another country"
+  },
+  {
+    "id": 178,
+    "topic": "INTERNATIONAL TRADE",
+    "examStyle": "JAMB",
+    "question": "A country has a comparative advantage in a product if it can",
+    "options": [
+      "produce it at a lower opportunity cost than other countries",
+      "produce less efficiently than other countries",
+      "import it at a higher cost",
+      "avoid producing it entirely"
+    ],
+    "answer": "produce it at a lower opportunity cost than other countries"
+  },
+  {
+    "id": 179,
+    "topic": "INTERNATIONAL TRADE",
+    "examStyle": "WAEC",
+    "question": "A trade deficit occurs when",
+    "options": [
+      "imports exceed exports",
+      "exports exceed imports",
+      "government spends more than it earns",
+      "inflation is high"
+    ],
+    "answer": "imports exceed exports"
+  },
+  {
+    "id": 180,
+    "topic": "INTERNATIONAL TRADE",
+    "examStyle": "NECO",
+    "question": "Tariffs are used to",
+    "options": [
+      "protect domestic industries",
+      "increase imports",
+      "reduce exports",
+      "control population"
+    ],
+    "answer": "protect domestic industries"
+  },
+  {
+    "id": 181,
+    "topic": "BALANCE OF TRADE AND PAYMENT",
+    "examStyle": "WAEC",
+    "question": "The balance of trade is",
+    "options": [
+      "the difference between exports and imports",
+      "total government revenue",
+      "total domestic consumption",
+      "the value of money in circulation"
+    ],
+    "answer": "the difference between exports and imports"
+  },
+  {
+    "id": 182,
+    "topic": "BALANCE OF TRADE AND PAYMENT",
+    "examStyle": "NECO",
+    "question": "A surplus in the balance of payments occurs when",
+    "options": [
+      "receipts from foreign countries exceed payments to them",
+      "imports exceed exports",
+      "government spending exceeds revenue",
+      "exports fall below domestic consumption"
+    ],
+    "answer": "receipts from foreign countries exceed payments to them"
+  },
+  {
+    "id": 183,
+    "topic": "BALANCE OF TRADE AND PAYMENT",
+    "examStyle": "JAMB",
+    "question": "The capital account in the balance of payments records",
+    "options": [
+      "foreign investments and loans",
+      "imports and exports of goods",
+      "government expenditure",
+      "population growth"
+    ],
+    "answer": "foreign investments and loans"
+  },
+  {
+    "id": 184,
+    "topic": "BALANCE OF TRADE AND PAYMENT",
+    "examStyle": "WAEC",
+    "question": "A persistent deficit in the balance of payments can lead to",
+    "options": [
+      "depletion of foreign reserves",
+      "increase in domestic production",
+      "reduction in population",
+      "lower inflation"
+    ],
+    "answer": "depletion of foreign reserves"
+  },
+  {
+    "id": 185,
+    "topic": "BALANCE OF TRADE AND PAYMENT",
+    "examStyle": "NECO",
+    "question": "Current account includes",
+    "options": [
+      "trade in goods and services",
+      "capital transfers",
+      "foreign loans",
+      "investment income only"
+    ],
+    "answer": "trade in goods and services"
+  },
+  {
+    "id": 186,
+    "topic": "ECONOMIC GROWTH DEVELOPMENT AND PLANNING",
+    "examStyle": "WAEC",
+    "question": "Economic growth refers to",
+    "options": [
+      "increase in real output of goods and services",
+      "population growth",
+      "increase in inflation rate",
+      "government budget surplus"
+    ],
+    "answer": "increase in real output of goods and services"
+  },
+  {
+    "id": 187,
+    "topic": "ECONOMIC GROWTH DEVELOPMENT AND PLANNING",
+    "examStyle": "NECO",
+    "question": "Development planning is necessary because",
+    "options": [
+      "resources are scarce and need efficient allocation",
+      "population is decreasing",
+      "markets are perfect",
+      "unemployment is always zero"
+    ],
+    "answer": "resources are scarce and need efficient allocation"
+  },
+  {
+    "id": 188,
+    "topic": "ECONOMIC GROWTH DEVELOPMENT AND PLANNING",
+    "examStyle": "JAMB",
+    "question": "A country can achieve sustainable economic growth by",
+    "options": [
+      "investing in infrastructure and human capital",
+      "reducing exports",
+      "printing more money",
+      "limiting education"
+    ],
+    "answer": "investing in infrastructure and human capital"
+  },
+  {
+    "id": 189,
+    "topic": "ECONOMIC GROWTH DEVELOPMENT AND PLANNING",
+    "examStyle": "WAEC",
+    "question": "GDP growth is usually measured over",
+    "options": ["a year", "a month", "a week", "a day"],
+    "answer": "a year"
+  },
+  {
+    "id": 190,
+    "topic": "ECONOMIC GROWTH DEVELOPMENT AND PLANNING",
+    "examStyle": "NECO",
+    "question": "Planning for economic development often involves",
+    "options": [
+      "setting production targets and allocating resources",
+      "ignoring scarce resources",
+      "reducing investment",
+      "restricting trade"
+    ],
+    "answer": "setting production targets and allocating resources"
+  },
+  {
+    "id": 191,
+    "topic": "INTERNATIONAL ECONOMIC ORGANISATIONS",
+    "examStyle": "WAEC",
+    "question": "The World Bank primarily provides",
+    "options": [
+      "loans for development projects",
+      "grants for individuals",
+      "military aid",
+      "import subsidies"
+    ],
+    "answer": "loans for development projects"
+  },
+  {
+    "id": 192,
+    "topic": "INTERNATIONAL ECONOMIC ORGANISATIONS",
+    "examStyle": "NECO",
+    "question": "IMF helps countries by",
+    "options": [
+      "providing short-term financial assistance",
+      "reducing population growth",
+      "imposing taxes",
+      "managing domestic firms"
+    ],
+    "answer": "providing short-term financial assistance"
+  },
+  {
+    "id": 193,
+    "topic": "INTERNATIONAL ECONOMIC ORGANISATIONS",
+    "examStyle": "JAMB",
+    "question": "WTO’s main function is to",
+    "options": [
+      "regulate international trade",
+      "lend to farmers",
+      "monitor population trends",
+      "control inflation domestically"
+    ],
+    "answer": "regulate international trade"
+  },
+  {
+    "id": 194,
+    "topic": "INTERNATIONAL ECONOMIC ORGANISATIONS",
+    "examStyle": "WAEC",
+    "question": "OECD aims to",
+    "options": [
+      "promote economic growth and cooperation among developed countries",
+      "reduce wages",
+      "increase military spending",
+      "control migration"
+    ],
+    "answer": "promote economic growth and cooperation among developed countries"
+  },
+  {
+    "id": 195,
+    "topic": "INTERNATIONAL ECONOMIC ORGANISATIONS",
+    "examStyle": "NECO",
+    "question": "An example of an international economic organization is",
+    "options": ["World Bank", "Local cooperative", "National Bank", "State government agency"],
+    "answer": "World Bank"
+  }
+]
+
+
+

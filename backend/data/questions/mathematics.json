@@ -1,0 +1,2788 @@
+[
+  {
+    "id": 10001,
+    "topic": "SET",
+    "examStyle": "WAEC",
+    "question": "Let A = {x | x is a multiple of 3 and less than 30} and B = {x | x is an even number and less than 30}. Find A ∩ B and prove that it is a subset of B.",
+    "options": ["{6, 12, 18, 24}", "{3, 6, 9}", "{2,4,6,8}", "{}"],
+    "answer": "{6, 12, 18, 24}"
+  },
+  {
+    "id": 10002,
+    "topic": "SET",
+    "examStyle": "JAMB",
+    "question": "If the universal set U = {1, 2, ..., 20}, A = {all primes less than 20} and B = {multiples of 4 less than 20}, prove that A ∩ B = ∅.",
+    "options": ["True", "False", "Partly true", "Not defined"],
+    "answer": "True"
+  },
+  {
+    "id": 10003,
+    "topic": "SET",
+    "examStyle": "NECO",
+    "question": "In a universal set U with n(U) = 50, if n(A) = 30, n(B) = 25, and n(A ∩ B) = 10, apply the principle of inclusion and exclusion to find n(A ∪ B).",
+    "options": ["45", "55", "40", "35"],
+    "answer": "45"
+  },
+  {
+    "id": 10004,
+    "topic": "SET",
+    "examStyle": "WAEC",
+    "question": "With sets A and B where A ⊂ B and n(B) = 40, n(A) = 15, find n(B - A) and prove with examples.",
+    "options": ["25", "40", "15", "20"],
+    "answer": "25"
+  },
+  {
+    "id": 10005,
+    "topic": "SET",
+    "examStyle": "JAMB",
+    "question": "For sets A, B, and C show the distributive law: A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) with detailed proof steps.",
+    "options": ["Law holds true", "Distributive law false", "None of these", "Undefined"],
+    "answer": "Law holds true"
+  },
+  {
+    "id": 10006,
+    "topic": "RATIO, RATES AND PROPORTION",
+    "examStyle": "WAEC",
+    "question": "If the ratio between the ages of two siblings is 5:8 and the elder is 9 years older, find the ages of both using algebraic steps.",
+    "options": ["15 and 24", "20 and 29", "18 and 27", "25 and 34"],
+    "answer": "15 and 24"
+  },
+  {
+    "id": 10007,
+    "topic": "RATIO, RATES AND PROPORTION",
+    "examStyle": "JAMB",
+    "question": "A quantity y varies jointly as x squared and z. If y = 18 when x = 2 and z = 3, find y when x=3 and z=6 with working steps.",
+    "options": ["81", "72", "108", "90"],
+    "answer": "108"
+  },
+  {
+    "id": 10008,
+    "topic": "RATIO, RATES AND PROPORTION",
+    "examStyle": "NECO",
+    "question": "Two pipes can fill a tank in 12 and 16 hours respectively. How long will it take both to fill the tank jointly? Provide the proof with working steps.",
+    "options": ["6.9 hours", "7 hours", "7.2 hours", "6.5 hours"],
+    "answer": "6.9 hours"
+  },
+  {
+    "id": 10009,
+    "topic": "RATIO, RATES AND PROPORTION",
+    "examStyle": "WAEC",
+    "question": "If a car travels 360 km in 4 hours and 600 km in 5 hours on two different occasions, find its average speed by detailed calculation.",
+    "options": ["84 km/h", "85 km/h", "86 km/h", "83 km/h"],
+    "answer": "84 km/h"
+  },
+  {
+    "id": 10010,
+    "topic": "RATIO, RATES AND PROPORTION",
+    "examStyle": "JAMB",
+    "question": "Divide 280 into three parts such that the ratios of first to second and second to third parts are 3:4 and 5:6 respectively, with working proof.",
+    "options": ["80, 120, 80", "90, 120, 70", "100, 110, 70", "70, 100, 110"],
+    "answer": "80, 120, 80"
+  },
+  {
+    "id": 10011,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "WAEC",
+    "question": "An article is sold for #2400 at 20% profit. Find the cost price and prove with steps.",
+    "options": ["#2000", "#1900", "#2100", "#2200"],
+    "answer": "#2000"
+  },
+  {
+    "id": 10012,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "JAMB",
+    "question": "If the price of a product was increased from #800 to #920, find the percentage increase and prove by formula.",
+    "options": ["15%", "12%", "13%", "14%"],
+    "answer": "15%"
+  },
+  {
+    "id": 10013,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "NECO",
+    "question": "Simplify the compound fraction (3/5) ÷ (6/7) and prove your answer by stepwise simplification.",
+    "options": ["7/10", "5/12", "13/35", "5/6"],
+    "answer": "7/10"
+  },
+  {
+    "id": 10014,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "WAEC",
+    "question": "Calculate the simple interest on #25,000 for 3 years at 8% p.a., with proof of formula usage.",
+    "options": ["#6,000", "#5,500", "#7,000", "#6,500"],
+    "answer": "#6,000"
+  },
+  {
+    "id": 10015,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "JAMB",
+    "question": "If 60% of a number is 180, find the number and prove using proportionality.",
+    "options": ["300", "280", "290", "310"],
+    "answer": "300"
+  },
+  {
+    "id": 10016,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "NECO",
+    "question": "Convert 0.375 into a fraction and prove it is in simplest form.",
+    "options": ["3/8", "6/16", "9/24", "12/32"],
+    "answer": "3/8"
+  },
+  {
+    "id": 10017,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "WAEC",
+    "question": "Decrease #550 by 12.5% and prove the calculation steps.",
+    "options": ["#481.25", "#485", "#482", "#490"],
+    "answer": "#481.25"
+  },
+  {
+    "id": 10018,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "JAMB",
+    "question": "Find the equivalent percentage of 9/20 and prove stepwise conversion.",
+    "options": ["45%", "44%", "43%", "46%"],
+    "answer": "45%"
+  },
+  {
+    "id": 10019,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "NECO",
+    "question": "An article costing #800 was sold at a 15% loss. Find the selling price and prove via calculations.",
+    "options": ["#680", "#700", "#720", "#690"],
+    "answer": "#680"
+  },
+  {
+    "id": 10020,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "WAEC",
+    "question": "Write 11.25% as a fraction and prove simplification steps.",
+    "options": ["9/80", "11/75", "15/80", "9/75"],
+    "answer": "9/80"
+  },
+  {
+    "id": 11031,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "WAEC",
+    "question": "A company’s profit increased by 20% in the first year, then decreased by 15% the following year. If the profit after the two years is #68,000, find the profit two years ago, showing full calculation steps.",
+    "options": [
+      "#59,000",
+      "#60,000",
+      "#65,000",
+      "#62,500",
+      "#58,000"
+    ],
+    "answer": "#58,000"
+  },
+  {
+    "id": 11032,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "JAMB",
+    "question": "An investment earns compound interest of 5% per annum, compounded quarterly. If the investment grows to #12,155 after 3 years, find the principal amount using stepwise compound interest formula.",
+    "options": [
+      "#10,000",
+      "#10,500",
+      "#11,000",
+      "#11,500",
+      "#9,900"
+    ],
+    "answer": "#10,000"
+  },
+  {
+    "id": 11033,
+    "topic": "PERCENTAGES / FRACTIONS",
+    "examStyle": "NECO",
+    "question": "A man buys an article at a 20% discount and sells at a 25% profit on the cost price. If the selling price is #4680, calculate the marked price with a clear explanation.",
+    "options": [
+      "#5500",
+      "#5800",
+      "#6000",
+      "#5200",
+      "#5600"
+    ],
+    "answer": "#5500"
+  },
+  {
+    "id": 11034,
+    "topic": "SIMPLE EQUATIONS AND FORMULAE",
+    "examStyle": "WAEC",
+    "question": "If eˣ = 1 + x + (x²/2!) + (x³/3!) + ... , prove that the series expansion for e^(-x) is 1 - x + (x²/2!) - (x³/3!) + ...",
+    "options": [
+      "By substituting -x in the series expansion of eˣ",
+      "By taking the reciprocal of eˣ",
+      "By differentiating eˣ",
+      "By integration of eˣ"
+    ],
+    "answer": "By substituting -x in the series expansion of eˣ"
+  },
+  {
+    "id": 11035,
+    "topic": "SIMPLE EQUATIONS AND FORMULAE",
+    "examStyle": "JAMB",
+    "question": "Find the sum and product of roots of equation 4x² - 12x + 9 = 0, then find the roots by solving the quadratic step-by-step.",
+    "options": [
+      "Sum = 3, Product = 9/4, Roots = 3/2",
+      "Sum = 4, Product = 2, Roots = 1 and 3",
+      "Sum = 3, Product = 2, Roots = 1",
+      "Sum = 4, Product = 9/4, Roots = 3"
+    ],
+    "answer": "Sum = 3, Product = 9/4, Roots = 3/2"
+  },
+  {
+    "id": 11036,
+    "topic": "LOGICAL REASONING",
+    "examStyle": "WAEC",
+    "question": "If all birds can fly and some small animals are birds, prove or disprove that some small animals can fly, supporting the reasoning steps.",
+    "options": [
+      "True, by syllogism",
+      "False, no connection",
+      "Cannot conclude",
+      "True, by inclusion"
+    ],
+    "answer": "True, by syllogism"
+  },
+  {
+    "id": 11037,
+    "topic": "LOGICAL REASONING",
+    "examStyle": "JAMB",
+    "question": "Use a truth table to determine the logical equivalence of the statements ¬(p ∧ q) and ¬p ∨ ¬q, showing intermediate truth values.",
+    "options": [
+      "Equivalent",
+      "Not equivalent",
+      "Equivalent only when p is true",
+      "Equivalent only when q is true"
+    ],
+    "answer": "Equivalent"
+  },
+  {
+    "id": 11038,
+    "topic": "LOGICAL REASONING",
+    "examStyle": "NECO",
+    "question": "Given the premises: 'If it rains, then the ground is wet' and 'The ground is not wet.' What formal inference can be drawn?",
+    "options": [
+      "It is not raining",
+      "It is raining",
+      "The statement is invalid",
+      "No inference"
+    ],
+    "answer": "It is not raining"
+  },
+  {
+    "id": 11039,
+    "topic": "LOGICAL REASONING",
+    "examStyle": "WAEC",
+    "question": "Show that the compound statement ¬(p ∨ q) is logically equivalent to ¬p ∧ ¬q using Venn diagrams and truth tables with explanations.",
+    "options": [
+      "Equivalent by De Morgan’s Law",
+      "Not equivalent, opposite",
+      "Equivalent only in some cases",
+      "Cannot be determined"
+    ],
+    "answer": "Equivalent by De Morgan’s Law"
+  },
+  {
+    "id": 11040,
+    "topic": "LOGICAL REASONING",
+    "examStyle": "JAMB",
+    "question": "Using direct proof, prove or disprove the statement: 'If n is an even integer, then n² is also even.'",
+    "options": [
+      "Proved direct proof",
+      "Disproved by counter-example",
+      "Proved by contradiction",
+      "Proved by induction"
+    ],
+    "answer": "Proved direct proof"
+  },
+  {
+    "id": 11041,
+    "topic": "VARIATION",
+    "examStyle": "WAEC",
+    "question": "If y varies directly as the square of x and inversely as the cube of z, and y=54 when x=3 and z=2, find the value of y when x=6 and z=4.",
+    "options": ["27", "54", "108", "216", "81"],
+    "answer": "27"
+  },
+  {
+    "id": 11042,
+    "topic": "VARIATION",
+    "examStyle": "JAMB",
+    "question": "A quantity P varies jointly as x and y and inversely as z. If P=10 when x=2, y=3 and z=4, find P when x=4, y=5 and z=6.",
+    "options": ["16.67", "14", "10", "15", "20"],
+    "answer": "16.67"
+  },
+  {
+    "id": 11043,
+    "topic": "VARIATION",
+    "examStyle": "NECO",
+    "question": "If a varies inversely as the square of b, and a=5 when b=2, find a when b=4.",
+    "options": ["1.25", "2", "5", "10", "0.625"],
+    "answer": "1.25"
+  },
+  {
+    "id": 11044,
+    "topic": "VARIATION",
+    "examStyle": "WAEC",
+    "question": "The volume V of a gas varies directly as the temperature T and inversely as the pressure P. Find the volume when T=100°C and P=1.5 atm, given V=5 L when T=50°C and P=1 atm.",
+    "options": ["3.33 L", "6 L", "4 L", "8 L", "7 L"],
+    "answer": "3.33 L"
+  },
+  {
+    "id": 11045,
+    "topic": "VARIATION",
+    "examStyle": "JAMB",
+    "question": "Speed varies inversely as the time. A car travels 360 km at 60 km/h. Find the time it takes to travel 360 km at 72 km/h.",
+    "options": ["6 hours", "5 hours", "4 hours", "7 hours", "3.5 hours"],
+    "answer": "5 hours"
+  },
+  {
+    "id": 11046,
+    "topic": "VARIATION",
+    "examStyle": "NECO",
+    "question": "If r varies directly as 1/p and inversely as the square root of q, and r=12 when p=3 and q=4, find r when p=2 and q=9.",
+    "options": ["12", "18", "16", "6", "8"],
+    "answer": "18"
+  },
+  {
+    "id": 11047,
+    "topic": "VARIATION",
+    "examStyle": "WAEC",
+    "question": "The time t taken to complete a job varies inversely as the number of workers n. If 6 workers complete it in 12 days, how many workers are needed to complete it in 8 days?",
+    "options": ["9", "8", "10", "6", "12"],
+    "answer": "9"
+  },
+  {
+    "id": 11048,
+    "topic": "VARIATION",
+    "examStyle": "JAMB",
+    "question": "If volume V of a gas varies as the temperature T and inversely as the pressure P, and V=10 when T=20 K and P=2 atm, find V when T=30 K and P=3 atm.",
+    "options": ["10", "15", "20", "5", "8"],
+    "answer": "10"
+  },
+  {
+    "id": 11049,
+    "topic": "VARIATION",
+    "examStyle": "NECO",
+    "question": "The resistance R in a wire varies directly as its length L and inversely as its cross-sectional area A. If R=30 when L=5m and A=3mm², find R when L=10m and A=6mm².",
+    "options": ["25", "30", "20", "15", "10"],
+    "answer": "25"
+  },
+  {
+    "id": 11050,
+    "topic": "VARIATION",
+    "examStyle": "WAEC",
+    "question": "If y varies jointly as x² and z³, and y=54 when x=3 and z=2, find y when x=6 and z=1.",
+    "options": ["108", "27", "216", "54", "81"],
+    "answer": "108"
+  },
+  {
+    "id": 11051,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "In triangle ABC, prove that the sum of the internal angles is 180° using parallel line properties and alternate interior angles.",
+    "options": ["Proof by parallel lines", "Using exterior angles", "Using Pythagoras theorem", "Using congruence"],
+    "answer": "Proof by parallel lines"
+  },
+  {
+    "id": 11052,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Prove that the diagonals of a rhombus bisect each other at right angles using vector or geometric methods.",
+    "options": ["Vector proof", "Coordinate proof", "Euclidean proof", "Algebraic proof"],
+    "answer": "Vector proof"
+  },
+  {
+    "id": 11053,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "The lengths of sides of a triangle are 7cm, 10cm, and 13cm. Prove that the triangle is right-angled using Pythagoras' theorem.",
+    "options": ["Right-angled", "Isosceles", "Equilateral", "Scalene"],
+    "answer": "Right-angled"
+  },
+  {
+    "id": 11054,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Show that the opposite angles of a cyclic quadrilateral sum to 180 degrees by proof using circle theorems.",
+    "options": ["Using inscribed angle theorem", "Using parallel lines", "Using right angles", "Using similarity"],
+    "answer": "Using inscribed angle theorem"
+  },
+  {
+    "id": 11055,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Prove that the sum of the exterior angles of any polygon is 360 degrees using angle sum properties.",
+    "options": ["Using interior angles", "By induction", "Using external angle theorem", "By parallel lines"],
+    "answer": "By induction"
+  },
+  {
+    "id": 11056,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "In a parallelogram, prove that opposite sides are equal and parallel using coordinate geometry.",
+    "options": ["Using vectors", "Using coordinate calculation", "By symmetry", "Using congruence"],
+    "answer": "Using coordinate calculation"
+  },
+  {
+    "id": 11057,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Find the area of a trapezium with parallel sides 10 cm and 14 cm, height 6 cm, showing calculation steps.",
+    "options": ["72 cm²", "84 cm²", "90 cm²", "80 cm²"],
+    "answer": "72 cm²"
+  },
+  {
+    "id": 11058,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Prove that two triangles with two equal sides and included angle equal are congruent (SAS criterion).",
+    "options": ["Proof by construction", "Using vectors", "Using similarity", "Using Pythagoras theorem"],
+    "answer": "Proof by construction"
+  },
+  {
+    "id": 11059,
+    "topic": "PLANE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "A square and an equilateral triangle have the same perimeter of 24 cm. Calculate and compare their areas with steps.",
+    "options": ["Square area > Triangle area", "Triangle area > Square area", "Areas equal", "Cannot determine"],
+    "answer": "Square area > Triangle area"
+  },
+  {
+    "id": 11060,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "WAEC",
+    "question": "Prove the identity: sin²θ + cos²θ = 1 using the unit circle definition.",
+    "options": ["Unit circle proof", "Algebraic proof", "Geometric proof", "Using limits"],
+    "answer": "Unit circle proof"
+  },
+  {
+    "id": 11061,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "JAMB",
+    "question": "If tan A = 3/4, find sin A and cos A by constructing the right triangle and applying identities.",
+    "options": ["sin A = 3/5, cos A = 4/5", "sin A = 4/5, cos A = 3/5", "sin A = 3/4, cos A = 4/3", "sin A = 5/3, cos A = 5/4"],
+    "answer": "sin A = 3/5, cos A = 4/5"
+  },
+  {
+    "id": 11062,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "NECO",
+    "question": "Solve for x in radians: 2 sin²x - 3 sin x + 1 = 0 within 0 ≤ x ≤ 2π.",
+    "options": ["x = π/6, 5π/6", "x = π/3, 2π/3", "x = π/4, 3π/4", "x = π/2, 3π/2"],
+    "answer": "x = π/6, 5π/6"
+  },
+  {
+    "id": 11063,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "WAEC",
+    "question": "Prove that sin 3θ = 3 sin θ - 4 sin³ θ using trigonometric identities step-by-step.",
+    "options": ["Triple angle identity proof", "Sum to product formula", "Product to sum formula", "Pythagorean identity"],
+    "answer": "Triple angle identity proof"
+  },
+  {
+    "id": 11064,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "JAMB",
+    "question": "Find the exact value of cos 75° using angle addition formulas.",
+    "options": ["(√6 - √2)/4", "(√6 + √2)/4", "(√3 - 1)/2", "(√3 + 1)/2"],
+    "answer": "(√6 - √2)/4"
+  },
+  {
+    "id": 11065,
+    "topic": "TRIGONOMETRY I",
+    "examStyle": "NECO",
+    "question": "If sin A = 3/5 and A is in the first quadrant, find tan A and sec A.",
+    "options": ["tan A = 3/4, sec A = 5/4", "tan A = 4/3, sec A = 5/3", "tan A = 4/3, sec A = 5/4", "tan A = 3/4, sec A = 4/5"],
+    "answer": "tan A = 4/3, sec A = 5/4"
+  },
+  {
+    "id": 12001,
+    "topic": "MENSURATION I",
+    "examStyle": "WAEC",
+    "question": "A cylindrical tank has a radius of 7 m and height of 14 m. Calculate the total surface area and prove by formula multiplication and addition of areas.",
+    "options": ["880 m²", "770 m²", "900 m²", "850 m²", "800 m²"],
+    "answer": "880 m²"
+  },
+  {
+    "id": 12002,
+    "topic": "MENSURATION I",
+    "examStyle": "JAMB",
+    "question": "Find the volume of a cone with base radius 4 cm and height 9 cm using stepwise mensuration formula proof.",
+    "options": ["150.8 cm³", "160.1 cm³", "180.6 cm³", "200 cm³", "125.6 cm³"],
+    "answer": "150.8 cm³"
+  },
+  {
+    "id": 12003,
+    "topic": "MENSURATION I",
+    "examStyle": "NECO",
+    "question": "Calculate the curved surface area of a hemisphere of radius 10 cm with detailed formula steps.",
+    "options": ["628 cm²", "314 cm²", "940 cm²", "1256 cm²", "1440 cm²"],
+    "answer": "628 cm²"
+  },
+  {
+    "id": 12004,
+    "topic": "MENSURATION I",
+    "examStyle": "WAEC",
+    "question": "A swimming pool is 25m long, 10m wide and 2m deep. Calculate the volume of water it can hold and the surface area needing tiles.",
+    "options": ["500 m³, 750 m²", "450 m³, 720 m²", "480 m³, 700 m²", "470 m³, 760 m²", "490 m³, 740 m²"],
+    "answer": "500 m³, 750 m²"
+  },
+  {
+    "id": 12005,
+    "topic": "MENSURATION I",
+    "examStyle": "JAMB",
+    "question": "Find the surface area of a cube given its volume is 64 cm³ with formula justification.",
+    "options": ["96 cm²", "144 cm²", "256 cm²", "64 cm²", "192 cm²"],
+    "answer": "96 cm²"
+  },
+  {
+    "id": 12006,
+    "topic": "MENSURATION I",
+    "examStyle": "NECO",
+    "question": "Calculate the area of sector radius 14cm and arc length 22cm with proof using sector formulas.",
+    "options": ["154 cm²", "160 cm²", "145 cm²", "140 cm²", "150 cm²"],
+    "answer": "154 cm²"
+  },
+  {
+    "id": 12007,
+    "topic": "MENSURATION I",
+    "examStyle": "WAEC",
+    "question": "Find the volume of a frustum of a cone with heights and radii 6cm, 4cm, 3cm and 1cm respectively, using stepwise mensuration proof.",
+    "options": ["226 cm³", "210 cm³", "200 cm³", "215 cm³", "230 cm³"],
+    "answer": "226 cm³"
+  },
+  {
+    "id": 12008,
+    "topic": "MENSURATION I",
+    "examStyle": "JAMB",
+    "question": "Calculate the curved surface area of a cylinder of height 10m and diameter 14m with formula application.",
+    "options": ["440 m²", "350 m²", "430 m²", "450 m²", "460 m²"],
+    "answer": "440 m²"
+  },
+  {
+    "id": 12009,
+    "topic": "MENSURATION I",
+    "examStyle": "NECO",
+    "question": "Find the total surface area of a sphere with radius 7cm, justifying the formula used.",
+    "options": ["615 cm²", "600 cm²", "550 cm²", "650 cm²", "670 cm²"],
+    "answer": "615 cm²"
+  },
+  {
+    "id": 12010,
+    "topic": "MENSURATION I",
+    "examStyle": "WAEC",
+    "question": "A cuboidal box has dimensions 8cm by 10cm by 15cm. Calculate its diagonal length, giving all steps using Pythagoras' theorem.",
+    "options": ["19.2 cm", "20 cm", "18.2 cm", "21 cm", "22 cm"],
+    "answer": "19.2 cm"
+  },
+  {
+    "id": 12011,
+    "topic": "MENSURATION II",
+    "examStyle": "WAEC",
+    "question": "Find the volume of a sphere with diameter 14cm by applying mensuration formulas carefully.",
+    "options": ["1436 cm³", "1500 cm³", "1450 cm³", "1400 cm³", "1480 cm³"],
+    "answer": "1436 cm³"
+  },
+  {
+    "id": 12012,
+    "topic": "MENSURATION II",
+    "examStyle": "JAMB",
+    "question": "Calculate the surface area of a cone with slant height 13cm and base diameter 10cm, showing all steps.",
+    "options": ["471 cm²", "450 cm²", "460 cm²", "480 cm²", "490 cm²"],
+    "answer": "471 cm²"
+  },
+  {
+    "id": 12013,
+    "topic": "MENSURATION II",
+    "examStyle": "NECO",
+    "question": "A spherical balloon is inflated so that its radius doubles. Find how many times its surface area increases.",
+    "options": ["4", "8", "2", "6", "16"],
+    "answer": "4"
+  },
+  {
+    "id": 12014,
+    "topic": "MENSURATION II",
+    "examStyle": "WAEC",
+    "question": "Calculate the volume of a hemisphere of radius 10cm, illustrating the formula steps.",
+    "options": ["2094 cm³", "2100 cm³", "2000 cm³", "2150 cm³", "2200 cm³"],
+    "answer": "2094 cm³"
+  },
+  {
+    "id": 12015,
+    "topic": "MENSURATION II",
+    "examStyle": "JAMB",
+    "question": "A frustum of a cone has radii 7cm and 5cm and height 12cm. Calculate its volume using mensuration formulas.",
+    "options": ["1170 cm³", "1150 cm³", "1200 cm³", "1120 cm³", "1180 cm³"],
+    "answer": "1170 cm³"
+  },
+  {
+    "id": 12016,
+    "topic": "MENSURATION II",
+    "examStyle": "NECO",
+    "question": "Find the total surface area of a right circular cylinder with radius 7cm and height 10cm with formula proof.",
+    "options": ["748 cm²", "700 cm²", "750 cm²", "730 cm²", "760 cm²"],
+    "answer": "748 cm²"
+  },
+  {
+    "id": 12017,
+    "topic": "MENSURATION II",
+    "examStyle": "WAEC",
+    "question": "Calculate the curved surface area of a cylinder with radius 4cm and height 9cm, showing formula steps.",
+    "options": ["226 cm²", "225 cm²", "230 cm²", "220 cm²", "215 cm²"],
+    "answer": "226 cm²"
+  },
+  {
+    "id": 12018,
+    "topic": "MENSURATION II",
+    "examStyle": "JAMB",
+    "question": "Find the diagonal of a cuboid with dimensions 5m by 12m by 8m, using Pythagorean theorem in 3D stepwise.",
+    "options": ["15 m", "14 m", "13 m", "16 m", "18 m"],
+    "answer": "15 m"
+  },
+  {
+    "id": 12019,
+    "topic": "MENSURATION II",
+    "examStyle": "NECO",
+    "question": "Find the area of a sector with radius 9cm and central angle 60°, showing detailed calculation.",
+    "options": ["42.4 cm²", "45 cm²", "40 cm²", "43 cm²", "41 cm²"],
+    "answer": "42.4 cm²"
+  },
+  {
+    "id": 12020,
+    "topic": "MENSURATION II",
+    "examStyle": "WAEC",
+    "question": "Calculate the surface area of a cube with side length 8cm, showing all calculation steps.",
+    "options": ["384 cm²", "395 cm²", "385 cm²", "380 cm²", "390 cm²"],
+    "answer": "384 cm²"
+  },
+  {
+    "id": 12021,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "WAEC",
+    "question": "Solve the triangle ABC given AB = 7cm, BC = 8cm, and angle B = 60° using the sine rule, with stepwise solving.",
+    "options": ["AC ≈ 9.82 cm", "AC ≈ 8.95 cm", "AC ≈ 9.5 cm", "AC ≈ 10 cm", "AC ≈ 9.2 cm"],
+    "answer": "AC ≈ 9.82 cm"
+  },
+  {
+    "id": 12022,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "JAMB",
+    "question": "Use the cosine rule to find the angle opposite side 10cm in a triangle with sides 10cm, 14cm, and 18cm.",
+    "options": ["43°", "45°", "47°", "50°", "40°"],
+    "answer": "43°"
+  },
+  {
+    "id": 12023,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "NECO",
+    "question": "Prove the identity tan θ = sin θ / cos θ using established trigonometric identities.",
+    "options": ["Using quotient identity", "Using double angle formulas", "Using Pythagorean identities", "Using co-function identities"],
+    "answer": "Using quotient identity"
+  },
+  {
+    "id": 12024,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "WAEC",
+    "question": "Find the height of a building if the angle of elevation from a point 30m away is 60° using trigonometry and proof.",
+    "options": ["51.96 m", "52 m", "50 m", "55 m", "53 m"],
+    "answer": "51.96 m"
+  },
+  {
+    "id": 12025,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "JAMB",
+    "question": "Derive the formula for the area of any triangle using 1/2 ab sin C with proof.",
+    "options": ["Using vector area", "Using parallelogram proof", "Using sine rule", "Using coordinate geometry"],
+    "answer": "Using parallelogram proof"
+  },
+  {
+    "id": 12026,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "NECO",
+    "question": "Evaluate cos 15° using angle difference formula with stepwise solution.",
+    "options": ["(√6 + √2)/4", "(√6 - √2)/4", "√3/2", "1/2", "√2/2"],
+    "answer": "(√6 + √2)/4"
+  },
+  {
+    "id": 12027,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "WAEC",
+    "question": "Solve for θ in degrees: 2 sin²θ - 3 sinθ + 1 = 0, within 0 ≤ θ ≤ 360° using quadratic methods.",
+    "options": ["30°, 150°", "45°, 135°", "60°, 120°", "15°, 165°", "90°, 180°"],
+    "answer": "30°, 150°"
+  },
+  {
+    "id": 12028,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "JAMB",
+    "question": "Prove that cot² θ + 1 = csc² θ using trigonometric identities.",
+    "options": ["Using reciprocal identities", "Using quotient identities", "Using Pythagorean identitites", "Using cofunction identitites"],
+    "answer": "Using Pythagorean identitites"
+  },
+  {
+    "id": 12029,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "NECO",
+    "question": "If sin A = 3/5 and A is acute, find cos A and tan A with explanations.",
+    "options": ["cos A = 4/5, tan A = 3/4", "cos A = 3/4, tan A = 4/5", "cos A = 5/4, tan A = 4/3", "cos A = 4/3, tan A = 3/5"],
+    "answer": "cos A = 4/5, tan A = 3/4"
+  },
+  {
+    "id": 12030,
+    "topic": "TRIGONOMETRY II",
+    "examStyle": "WAEC",
+    "question": "Express sin 3θ in terms of sin θ using trigonometric identities, proving step-by-step.",
+    "options": ["3 sin θ - 4 sin³ θ", "4 sin θ - 3 sin³ θ", "3 sin θ + 4 sin³ θ", "3 sin θ - 2 sin³ θ"],
+    "answer": "3 sin θ - 4 sin³ θ"
+  },
+  {
+    "id": 13001,
+    "topic": "CONSTRUCTION",
+    "examStyle": "WAEC",
+    "question": "Demonstrate the construction of the perpendicular bisector of a line segment using a ruler and compass. Provide a step-by-step justification of why this construction works.",
+    "options": [
+      "Draw arcs from endpoints with equal radius greater than half-length, join intersections",
+      "Draw line through midpoint only",
+      "Fold paper along segment",
+      "Construct midpoint by measuring"
+    ],
+    "answer": "Draw arcs from endpoints with equal radius greater than half-length, join intersections"
+  },
+  {
+    "id": 13002,
+    "topic": "CONSTRUCTION",
+    "examStyle": "JAMB",
+    "question": "Construct an angle of 75 degrees using ruler and compass, explaining every step and why it results in 75 degrees.",
+    "options": [
+      "Construct 60° and 15° angles and add",
+      "Bisect 150° angle",
+      "Construct 45° and 30°",
+      "Draw angle directly"
+    ],
+    "answer": "Construct 60° and 15° angles and add"
+  },
+  {
+    "id": 13003,
+    "topic": "CONSTRUCTION",
+    "examStyle": "NECO",
+    "question": "Construct a triangle given one side, the sum of the other two sides, and the altitude to the given side. Write the justification for your construction.",
+    "options": [
+      "Draw base, draw circle for sum of sides, erect altitude",
+      "Draw triangle, bisect angles",
+      "Draw right angle then sides",
+      "Use equilateral triangle"
+    ],
+    "answer": "Draw base, draw circle for sum of sides, erect altitude"
+  },
+  {
+    "id": 13004,
+    "topic": "CONSTRUCTION",
+    "examStyle": "WAEC",
+    "question": "Construct the bisector of a given angle using a ruler and compass and prove the correctness of the bisector.",
+    "options": [
+      "Draw arcs from vertex intersecting sides, bisect segment",
+      "Fold paper along angle",
+      "Draw equal sides",
+      "Construct perpendicular bisector"
+    ],
+    "answer": "Draw arcs from vertex intersecting sides, bisect segment"
+  },
+  {
+    "id": 13005,
+    "topic": "CONSTRUCTION",
+    "examStyle": "JAMB",
+    "question": "Describe how to construct a triangle from its three medians, explaining the proof of uniqueness of the triangle.",
+    "options": [
+      "Use centroid properties",
+      "Use side lengths",
+      "Construct angles then sides",
+      "Draw median bisectors"
+    ],
+    "answer": "Use centroid properties"
+  },
+  {
+    "id": 13006,
+    "topic": "CONSTRUCTION",
+    "examStyle": "NECO",
+    "question": "Construct tangents to a circle from a point outside the circle and prove that the constructed line is tangent.",
+    "options": [
+      "Join external point to center, erect perpendicular bisector",
+      "Draw radius",
+      "Construct chord",
+      "Draw secant"
+    ],
+    "answer": "Join external point to center, erect perpendicular bisector"
+  },
+  {
+    "id": 13007,
+    "topic": "CONSTRUCTION",
+    "examStyle": "WAEC",
+    "question": "Construct a square with area equal to a given rectangle using ruler and compass, proving the process.",
+    "options": [
+      "Construct mean proportional between sides",
+      "Construct midpoints",
+      "Draw rectangle diagonal",
+      "Bisect angles"
+    ],
+    "answer": "Construct mean proportional between sides"
+  },
+  {
+    "id": 13008,
+    "topic": "CONSTRUCTION",
+    "examStyle": "JAMB",
+    "question": "Construct a circle passing through three given non-collinear points and prove the uniqueness of the circle.",
+    "options": [
+      "Construct perpendicular bisectors of chords and find intersection",
+      "Draw circle arbitrarily",
+      "Use ruler",
+      "Draw tangent circles"
+    ],
+    "answer": "Construct perpendicular bisectors of chords and find intersection"
+  },
+  {
+    "id": 13009,
+    "topic": "CONSTRUCTION",
+    "examStyle": "NECO",
+    "question": "Construct an equilateral triangle given one side using ruler and compass. Prove why the triangle is equilateral.",
+    "options": [
+      "Draw arcs from endpoints with radius equal to side length",
+      "Use protractor",
+      "Draw equal sides using ruler",
+      "Construct midpoint"
+    ],
+    "answer": "Draw arcs from endpoints with radius equal to side length"
+  },
+  {
+    "id": 13010,
+    "topic": "CONSTRUCTION",
+    "examStyle": "WAEC",
+    "question": "Construct a triangle given two sides and the median to one side, with detailed steps and justification.",
+    "options": [
+      "Use midpoint and median properties",
+      "Draw altitude first",
+      "Draw two sides and angle",
+      "Use compass directly"
+    ],
+    "answer": "Use midpoint and median properties"
+  },
+  {
+    "id": 13011,
+    "topic": "STATISTICS I",
+    "examStyle": "WAEC",
+    "question": "Given frequency distribution, compute the mean, median, mode, and provide stepwise proofs.",
+    "options": [
+      "Mid-point method for mean, cumulative frequency for median, modal class formula",
+      "Using sample mean only",
+      "Using mode as average",
+      "Using mid-value"
+    ],
+    "answer": "Mid-point method for mean, cumulative frequency for median, modal class formula"
+  },
+  {
+    "id": 13012,
+    "topic": "STATISTICS I",
+    "examStyle": "JAMB",
+    "question": "Compute variance and standard deviation for data set [3, 7, 7, 19, 24] with all formulas and proof.",
+    "options": [
+      "Use mean, deviations, squares of deviations",
+      "Use only range",
+      "Use median",
+      "Approximate"
+    ],
+    "answer": "Use mean, deviations, squares of deviations"
+  },
+  {
+    "id": 13013,
+    "topic": "STATISTICS I",
+    "examStyle": "NECO",
+    "question": "Calculate cumulative frequencies and use them to find the median class and median value from grouped data.",
+    "options": [
+      "Calculate cumulative frequency and median class",
+      "Use mode as median",
+      "Use mean as median",
+      "Approximate"
+    ],
+    "answer": "Calculate cumulative frequency and median class"
+  },
+  {
+    "id": 13014,
+    "topic": "STATISTICS I",
+    "examStyle": "WAEC",
+    "question": "Given a histogram, identify the modal class and justify using reasoning.",
+    "options": [
+      "Highest frequency class",
+      "Class with lowest frequency",
+      "Class with mid-frequency",
+      "No mode"
+    ],
+    "answer": "Highest frequency class"
+  },
+  {
+    "id": 13015,
+    "topic": "STATISTICS I",
+    "examStyle": "JAMB",
+    "question": "Calculate interquartile range from given quartiles Q1 and Q3 and explain its significance.",
+    "options": [
+      "Subtract Q1 from Q3",
+      "Add Q1 and Q3",
+      "Multiply Q1 and Q3",
+      "Average of Q1 and Q3"
+    ],
+    "answer": "Subtract Q1 from Q3"
+  },
+  {
+    "id": 13016,
+    "topic": "STATISTICS I",
+    "examStyle": "NECO",
+    "question": "Discuss effect of outliers on mean, median, and mode, and suggest the most robust measure for central tendency.",
+    "options": [
+      "Median is most robust",
+      "Mean is most robust",
+      "Mode is most robust",
+      "All are equally affected"
+    ],
+    "answer": "Median is most robust"
+  },
+  {
+    "id": 13017,
+    "topic": "STATISTICS I",
+    "examStyle": "WAEC",
+    "question": "Explain how to plot a cumulative frequency curve from grouped data step-by-step.",
+    "options": [
+      "Plot cumulative frequencies against upper class boundaries",
+      "Plot frequencies against midpoints",
+      "Plot class boundaries only",
+      "Draw bar graph"
+    ],
+    "answer": "Plot cumulative frequencies against upper class boundaries"
+  },
+  {
+    "id": 13018,
+    "topic": "STATISTICS I",
+    "examStyle": "JAMB",
+    "question": "Describe components of a box and whisker plot and interpretation using sample data.",
+    "options": [
+      "Min, Q1, median, Q3, max",
+      "Mean and mode",
+      "Cumulative frequency",
+      "Range and variance"
+    ],
+    "answer": "Min, Q1, median, Q3, max"
+  },
+  {
+    "id": 13019,
+    "topic": "STATISTICS I",
+    "examStyle": "NECO",
+    "question": "Explain how mean deviation summarizes data and its advantage over standard deviation.",
+    "options": [
+      "Less affected by outliers",
+      "More complex to calculate",
+      "Always larger than SD",
+      "Uses square of deviations"
+    ],
+    "answer": "Less affected by outliers"
+  },
+  {
+    "id": 13020,
+    "topic": "STATISTICS I",
+    "examStyle": "WAEC",
+    "question": "State properties of normal distribution and explain the relationship of mean, median, and mode.",
+    "options": [
+      "Mean = Median = Mode",
+      "Mean is always largest",
+      "Mode is smallest",
+      "Mean > Median > Mode"
+    ],
+    "answer": "Mean = Median = Mode"
+  },
+  {
+    "id": 13021,
+    "topic": "SURDS",
+    "examStyle": "WAEC",
+    "question": "Simplify and rationalize the denominator of \\( \\frac{1}{\\sqrt{3} - \\sqrt{2}} \\) using stepwise surd manipulation.",
+    "options": [
+      "\\( \\sqrt{3} + \\sqrt{2} \\)",
+      "\\( \\sqrt{3} - \\sqrt{2} \\)",
+      "\\( \\sqrt{5} \\)",
+      "\\( \\frac{1}{\\sqrt{5}} \\)",
+      "\\( \\sqrt{2} + \\sqrt{3} \\)"
+    ],
+    "answer": "\\( \\sqrt{3} + \\sqrt{2} \\)"
+  },
+  {
+    "id": 13022,
+    "topic": "SURDS",
+    "examStyle": "JAMB",
+    "question": "Express \\( \\sqrt{50} + \\sqrt{32} - \\sqrt{18} \\) in simplest surd form.",
+    "options": [
+      "\\( 6\\sqrt{2} \\)",
+      "\\( 7\\sqrt{2} \\)",
+      "\\( 6\\sqrt{3} \\)",
+      "\\( 4\\sqrt{2} \\)",
+      "\\( 5\\sqrt{3} \\)"
+    ],
+    "answer": "\\( 6\\sqrt{2} \\)"
+  },
+  {
+    "id": 13023,
+    "topic": "SURDS",
+    "examStyle": "NECO",
+    "question": "Rationalize \\( \\frac{3}{2 + \\sqrt{5}} \\) showing every algebraic step.",
+    "options": [
+      "\\( \\frac{3(2 - \\sqrt{5})}{-1} \\)",
+      "\\( \\frac{6 - 3\\sqrt{5}}{-1} \\)",
+      "\\( \\frac{3(2 - \\sqrt{5})}{1} \\)",
+      "\\( \\frac{6 + 3\\sqrt{5}}{1} \\)",
+      "\\( \\frac{3(2 + \\sqrt{5})}{-1} \\)"
+    ],
+    "answer": "\\( \\frac{3(2 - \\sqrt{5})}{-1} \\)"
+  },
+  {
+    "id": 13024,
+    "topic": "SURDS",
+    "examStyle": "WAEC",
+    "question": "Simplify \\( (\\sqrt{5} + \\sqrt{2})(\\sqrt{5} - \\sqrt{2}) \\) using FOIL method.",
+    "options": [
+      "3",
+      "7",
+      "5",
+      "10",
+      "1"
+    ],
+    "answer": "3"
+  },
+  {
+    "id": 13025,
+    "topic": "SURDS",
+    "examStyle": "JAMB",
+    "question": "Simplify \\( \\sqrt{18} + \\sqrt{8} - \\sqrt{50} \\).",
+    "options": [
+      "0",
+      "\\( 4\\sqrt{2} \\)",
+      "\\( 5\\sqrt{3} \\)",
+      "\\( 3\\sqrt{3} \\)",
+      "\\( 6\\sqrt{2} \\)"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 14001,
+    "topic": "APPROXIMATION",
+    "examStyle": "WAEC",
+    "question": "Approximate 23.46789 to 3 decimal places and explain the rounding rules applied.",
+    "options": ["23.468", "23.467", "23.470", "23.460", "23.465"],
+    "answer": "23.468"
+  },
+  {
+    "id": 14002,
+    "topic": "APPROXIMATION",
+    "examStyle": "JAMB",
+    "question": "Express 0.00056782 in standard form to 4 significant figures.",
+    "options": ["5.678 × 10⁻⁴", "5.678 × 10⁻³", "5.678 × 10⁻⁵", "5.678 × 10⁻²", "5.680 × 10⁻⁴"],
+    "answer": "5.678 × 10⁻⁴"
+  },
+  {
+    "id": 14003,
+    "topic": "APPROXIMATION",
+    "examStyle": "NECO",
+    "question": "Evaluate \\(\\frac{2.813 \\times 10^{-3} \\times 1.063}{5.637 \\times 10^{-2}}\\) rounded to 2 significant figures.",
+    "options": ["5.3 × 10⁻²", "5.4 × 10⁻²", "5.2 × 10⁻²", "5.5 × 10⁻²", "5.0 × 10⁻²"],
+    "answer": "5.3 × 10⁻²"
+  },
+  {
+    "id": 14004,
+    "topic": "APPROXIMATION",
+    "examStyle": "WAEC",
+    "question": "Round 0.9956 to the nearest tenth and explain the rounding process.",
+    "options": ["1.0", "0.9", "1.1", "0.99", "1.00"],
+    "answer": "1.0"
+  },
+  {
+    "id": 14005,
+    "topic": "APPROXIMATION",
+    "examStyle": "JAMB",
+    "question": "Round 4.67891 to 4 significant figures and explain your steps.",
+    "options": ["4.679", "4.678", "4.680", "4.670", "4.675"],
+    "answer": "4.679"
+  },
+  {
+    "id": 14006,
+    "topic": "APPROXIMATION",
+    "examStyle": "NECO",
+    "question": "Approximate the value of \\(\\sqrt{2}\\) to 4 decimal places using iterative method.",
+    "options": ["1.4142", "1.4143", "1.4140", "1.4141", "1.4144"],
+    "answer": "1.4142"
+  },
+  {
+    "id": 14007,
+    "topic": "APPROXIMATION",
+    "examStyle": "WAEC",
+    "question": "Estimate the value of \\(\\pi\\) to 5 significant figures by truncating after successive decimal expansions.",
+    "options": ["3.1415", "3.1416", "3.14159", "3.142", "3.141"],
+    "answer": "3.1415"
+  },
+  {
+    "id": 14008,
+    "topic": "APPROXIMATION",
+    "examStyle": "JAMB",
+    "question": "Use significant figures to determine the product of 4.567 and 3.42 rounded appropriately.",
+    "options": ["15.6", "15.61", "15.62", "15.609", "16"],
+    "answer": "15.6"
+  },
+  {
+    "id": 14009,
+    "topic": "APPROXIMATION",
+    "examStyle": "NECO",
+    "question": "Express 0.00034560 to 2 significant figure in standard form.",
+    "options": ["3.5 × 10⁻⁴", "3.46 × 10⁻⁴", "3.4 × 10⁻⁴", "3.45 × 10⁻⁴", "3.56 × 10⁻⁴"],
+    "answer": "3.5 × 10⁻⁴"
+  },
+  {
+    "id": 14010,
+    "topic": "APPROXIMATION",
+    "examStyle": "WAEC",
+    "question": "Round the number 23456.789 to the nearest hundred using rounding rules.",
+    "options": ["23500", "23400", "23450", "23600", "23300"],
+    "answer": "23500"
+  },
+  {
+    "id": 14011,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Solve \\(2x^{2} - 5x + 3 = 0\\) using the quadratic formula, showing all intermediate steps.",
+    "options": ["x = 1 or x = 1.5", "x = 3 or x = 0.5", "x = -1 or x = 3", "x = 2 or x = -1.5", "x = 0 or x = 3"],
+    "answer": "x = 1 or x = 1.5"
+  },
+  {
+    "id": 14012,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Factorize the quadratic \\(x^{2} - 7x + 10 = 0\\) and find the roots.",
+    "options": ["(x - 2)(x - 5)", "(x - 3)(x - 4)", "(x + 2)(x - 5)", "(x - 1)(x - 10)", "(x - 2)(x - 4)"],
+    "answer": "(x - 2)(x - 5)"
+  },
+  {
+    "id": 14013,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "If the roots of \\(x^{2} + px + 12 = 0\\) are 3 and 4, find the value of p and the quadratic equation.",
+    "options": ["p = -7, equation \\(x^{2} - 7x + 12 = 0\\)", "p = 7, equation \\(x^{2} + 7x + 12 = 0\\)", "p = -12, equation \\(x^{2} - 12x + 7 = 0\\)", "p = 12, equation \\(x^{2} + 12x + 7 = 0\\)", "p = -3, equation \\(x^{2} - 3x + 12 = 0\\)"],
+    "answer": "p = -7, equation \\(x^{2} - 7x + 12 = 0\\)"
+  },
+  {
+    "id": 14014,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Find the vertex of the parabola given by \\(y = 2x^{2} - 8x + 6\\) and state whether it is a max or min point.",
+    "options": ["Vertex (2, -2), minimum", "Vertex (2, 2), maximum", "Vertex (-2, 2), minimum", "Vertex (-2, -2), maximum", "Vertex (4, 6), minimum"],
+    "answer": "Vertex (2, -2), minimum"
+  },
+  {
+    "id": 14015,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Determine the value of k so that the quadratic \\(x^{2} + kx + 16 = 0\\) has equal roots.",
+    "options": ["k = -8", "k = 8", "k = 4", "k = -4", "k = 16"],
+    "answer": "k = -8"
+  },
+  {
+    "id": 14016,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "Solve the quadratic inequality \\(x^{2} - 5x + 6 /leq 0\\) and represent the solution on a number line.",
+    "options": ["1 ≤ x ≤ 3", "x ≤ 1 or x ≥ 3", "1 < x < 3", "x < 1 or x > 3", "x ≥ 1 and x ≤ 3"],
+    "answer": "1 ≤ x ≤ 3"
+  },
+  {
+    "id": 14017,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Find the sum and product of roots of the quadratic \\(3x^{2} - 7x + 4= 0\\) and verify using the formula for roots.",
+    "options": ["Sum = 7/3, Product = 4/3", "Sum = -7/3, Product = 4/3", "Sum = 7, Product = 4", "Sum = 3/7, Product = 3/4", "Sum = 3, Product = 7"],
+    "answer": "Sum = 7/3, Product = 4/3"
+  },
+  {
+    "id": 14018,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Find the axis of symmetry of the parabola \\(y = x^{2} - 6x + 9\\) and calculate the minimum value of y.",
+    "options": ["x = 3, minimum y = 0", "x = 6, minimum y = 9", "x = -3, minimum y = 0", "x = 3, minimum y = 9", "x = -6, minimum y = -9"],
+    "answer": "x = 3, minimum y = 0"
+  },
+  {
+    "id": 14019,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "Sketch the graph of the quadratic function \\(y = -x^{2} + 4x - 3\\) showing vertex and axis of symmetry.",
+    "options": [
+      "Vertex (2,1), axis x=2",
+      "Vertex (1,2), axis y=2",
+      "Vertex (2,-1), axis x=-2",
+      "Vertex (-2,1), axis y=-2",
+      "Vertex (1,-2), axis y=1"
+    ],
+    "answer": "Vertex (2,1), axis x=2"
+  },
+  {
+    "id": 14020,
+    "topic": "QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "If \\(x^{2} + px + 36 = 0\\) has roots differing by 6, find the value of p.",
+    "options": ["± 10", "± 6", "± 8", "± 12", "± 9"],
+    "answer": "± 10"
+  },
+  {
+    "id": 15001,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Solve the simultaneous equations: \\(x + y = 7\\) and \\(x^2 + y^2 = 25\\), showing full working steps.",
+    "options": ["(3,4) and (4,3)", "(2,5) and (5,2)", "(1,6) and (6,1)", "(4,5) and (5,4)", "(3,5) and (5,3)"],
+    "answer": "(3,4) and (4,3)"
+  },
+  {
+    "id": 15002,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Find solutions to \\(y = x + 3\\) and \\(y = x^2 + 3x\\) simultaneously by substitution and factorization.",
+    "options": ["x=-3 or x=1", "x=3 or x=1", "x=-1 or x=3", "x=1 or x=2", "x=0 or x=4"],
+    "answer": "x=-3 or x=1"
+  },
+  {
+    "id": 15003,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "Solve \\(x^2 + y = 7\\) and \\(2x + y^2 = 11\\) for x and y.",
+    "options": ["(2,3) and (3,1)", "(1,2) and (2,5)", "(3,4) and (4,3)", "(2,2) and (3,3)", "(1,3) and (3,1)"],
+    "answer": "(2,3) and (3,1)"
+  },
+  {
+    "id": 15004,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Solving for intersection points of line \\(y=x-2\\) and parabola \\(2x^2 - xy = 11\\).",
+    "options": ["(4.5, 2.5), (2.5, 0.5)", "(3, 1), (2, 0)", "(5, 3), (3, 2)", "(4, 2), (2, 1)", "(3, 2), (1, 0)"],
+    "answer": "(4.5, 2.5), (2.5, 0.5)"
+  },
+  {
+    "id": 15005,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Find solution(s) to \\(y=x^2+1\\) and \\(y=2x+3\\) by substitution method.",
+    "options": ["x=1, y=5", "x=0, y=3", "x=2, y=7", "x=-1, y=1", "x=1, y=4"],
+    "answer": "x=1, y=5"
+  },
+  {
+    "id": 15006,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "Determine values for \\(x\\) and \\(y\\) satisfying \\(x y = 12\\) and \\(y - 3x + 9 = 0\\).",
+    "options": ["(3, 4)", "(4, 3)", "(2, 6)", "(6, 2)", "(1, 12)"],
+    "answer": "(3, 4)"
+  },
+  {
+    "id": 15007,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Find points of intersection of the line \\(y=3x+9\\) and the curve \\(y=-x^2+5x+2\\).",
+    "options": ["(1, 12), (4, 21)", "(2, 15), (-1, 6)", "(3, 18), (-2, 3)", "(0, 9), (5, 24)", "(1, 12), (3, 18)"],
+    "answer": "(1, 12), (4, 21)"
+  },
+  {
+    "id": 15008,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "JAMB",
+    "question": "Solve simultaneously the system \\(x+y=4\\) and \\(y=x^2+x-14\\).",
+    "options": ["(7, -3), (-2, 6)", "(6, -2), (-3, 7)", "(5, -1), (-1, 5)", "(4, 0), (0, 4)", "(3, 1), (1, 3)"],
+    "answer": "(7, -3), (-2, 6)"
+  },
+  {
+    "id": 15009,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "NECO",
+    "question": "Determine the number of real solutions for the system given by \\(y=x+1\\) and \\(y=x^{2}-1\\).",
+    "options": ["Two solutions", "One solution", "No real solutions", "Infinite solutions", "Three solutions"],
+    "answer": "Two solutions"
+  },
+  {
+    "id": 15010,
+    "topic": "SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS",
+    "examStyle": "WAEC",
+    "question": "Find the solution set of \\(x^{2}+y^{2}=13\\) and \\(y=x^{2}+3x-1\\).",
+    "options": ["(1, 3), (-1, -3)", "(2, 4), (-2, -4)", "(0, 1), (1, 0)", "(3, 1), (-3, -1)", "(4, 2), (-4, -2)"],
+    "answer": "(1, 3), (-1, -3)"
+  },
+  {
+    "id": 15011,
+    "topic": "STATISTICS II",
+    "examStyle": "WAEC",
+    "question": "Calculate the variance and standard deviation for the data set: 4, 7, 7, 10, 15 using formulas and proof.",
+    "options": [
+      "Variance = 15, SD = 3.87",
+      "Variance = 14, SD = 3.7",
+      "Variance = 17, SD = 4.12",
+      "Variance = 16, SD = 4",
+      "Variance = 13, SD = 3.6"
+    ],
+    "answer": "Variance = 15, SD = 3.87"
+  },
+  {
+    "id": 15012,
+    "topic": "STATISTICS II",
+    "examStyle": "JAMB",
+    "question": "Explain how to construct a box plot from a data set and interpret the quartiles.",
+    "options": [
+      "Identify min, max, median, Q1, Q3 and draw box and whiskers",
+      "Plot frequencies",
+      "Calculate mean and median only",
+      "Plot histogram"
+    ],
+    "answer": "Identify min, max, median, Q1, Q3 and draw box and whiskers"
+  },
+  {
+    "id": 15013,
+    "topic": "STATISTICS II",
+    "examStyle": "NECO",
+    "question": "Given grouped data, explain how to calculate the cumulative frequency and use it to find the median class.",
+    "options": [
+      "Find cumulative frequencies and locate median class",
+      "Estimate mean from data",
+      "Calculate mode",
+      "Calculate range"
+    ],
+    "answer": "Find cumulative frequencies and locate median class"
+  },
+  {
+    "id": 15014,
+    "topic": "STATISTICS II",
+    "examStyle": "WAEC",
+    "question": "Calculate the mean deviation from the mean for data: 6, 8, 10, 14, 16 with full working.",
+    "options": ["3.2", "3.6", "2.8", "3.0", "3.4"],
+    "answer": "3.2"
+  },
+  {
+    "id": 15015,
+    "topic": "STATISTICS II",
+    "examStyle": "JAMB",
+    "question": "Discuss the difference between population and sample variance with examples.",
+    "options": [
+      "Sample variance divides by n-1; population by n",
+      "Population variance divides by n-1; sample by n",
+      "Both divide by n",
+      "Both divide by n-1"
+    ],
+    "answer": "Sample variance divides by n-1; population by n"
+  },
+  {
+    "id": 15016,
+    "topic": "STATISTICS II",
+    "examStyle": "NECO",
+    "question": "What is the effect of outliers on the mean and median of a data set? Give an example.",
+    "options": [
+      "Mean is affected but median is not",
+      "Median is affected but mean is not",
+      "Both are greatly affected",
+      "Neither affected"
+    ],
+    "answer": "Mean is affected but median is not"
+  },
+  {
+    "id": 15017,
+    "topic": "STATISTICS II",
+    "examStyle": "WAEC",
+    "question": "Construct a frequency polygon from the grouped data and interpret it.",
+    "options": [
+      "Plot frequencies at class midpoints and join",
+      "Plot cumulative frequency",
+      "Plot median values",
+      "Plot class limits"
+    ],
+    "answer": "Plot frequencies at class midpoints and join"
+  },
+  {
+    "id": 15018,
+    "topic": "STATISTICS II",
+    "examStyle": "JAMB",
+    "question": "Explain the concept of standard score (z-score) and calculate for x=75, mean=70, SD=5.",
+    "options": [
+      "z = 1",
+      "z = -1",
+      "z = 0.5",
+      "z = -0.5"
+    ],
+    "answer": "z = 1"
+  },
+  {
+    "id": 15019,
+    "topic": "STATISTICS II",
+    "examStyle": "NECO",
+    "question": "Find the quartiles Q1, Q2, and Q3 for the data: 10, 12, 15, 18, 20, 22, 25.",
+    "options": [
+      "Q1=12, Q2=18, Q3=22",
+      "Q1=10, Q2=15, Q3=20",
+      "Q1=15, Q2=18, Q3=25",
+      "Q1=12, Q2=15, Q3=22"
+    ],
+    "answer": "Q1=12, Q2=18, Q3=22"
+  },
+  {
+    "id": 15020,
+    "topic": "STATISTICS II",
+    "examStyle": "WAEC",
+    "question": "What is the difference between discrete and continuous data? Give examples.",
+    "options": [
+      "Discrete is countable; continuous is measurable",
+      "Discrete is measurable; continuous is countable",
+      "Discrete has decimals; continuous does not",
+      "Both are the same"
+    ],
+    "answer": "Discrete is countable; continuous is measurable"
+  },
+  {
+    "id": 16001,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "WAEC",
+    "question": "In an arithmetic progression, the 4th term is 14 and the 11th term is 70. Find the sum of the first 12 terms.",
+    "options": ["492", "480", "484", "496", "500"],
+    "answer": "492"
+  },
+  {
+    "id": 16002,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "JAMB",
+    "question": "The first term of a geometric progression is 3 and the common ratio is 2. Find the sum of the first 6 terms.",
+    "options": ["189", "190", "192", "195", "200"],
+    "answer": "189"
+  },
+  {
+    "id": 16003,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "NECO",
+    "question": "If the sum to infinity of a geometric series is 24 and the first term is 16, find the common ratio.",
+    "options": ["2/3", "3/4", "1/3", "1/2", "1/4"],
+    "answer": "1/3"
+  },
+  {
+    "id": 16004,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "WAEC",
+    "question": "Find the 10th term of the arithmetic progression: 5, 8, 11, ...",
+    "options": ["32", "35", "30", "31", "33"],
+    "answer": "32"
+  },
+  {
+    "id": 16005,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "JAMB",
+    "question": "The sum of the first n terms of an arithmetic progression is given by \\(S_n = n^2 + 3n\\). Find the nth term \\(a_n\\).",
+    "options": ["2n + 3", "2n - 3", "n + 3", "3n + 2", "n - 3"],
+    "answer": "2n + 3"
+  },
+  {
+    "id": 16006,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "NECO",
+    "question": "Find the sum of first 15 terms of the geometric series where \\(a = 7\\) and \\(r = \\frac{1}{2}\\).",
+    "options": ["13.999", "14", "10", "12", "15"],
+    "answer": "13.999"
+  },
+  {
+    "id": 16007,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "WAEC",
+    "question": "If the 5th term of an arithmetic progression is 20 and the 8th term is 32, find the first term and common difference.",
+    "options": ["a = 8, d = 4", "a = 4, d = 3", "a = 20, d = 12", "a = 8, d = 3", "a = 5, d = 4"],
+    "answer": "a = 8, d = 4"
+  },
+  {
+    "id": 16008,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "JAMB",
+    "question": "A geometric progression has a first term of 12 and fourth term of 96. Find the common ratio.",
+    "options": ["2", "3", "4", "5", "6"],
+    "answer": "2"
+  },
+  {
+    "id": 16009,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "NECO",
+    "question": "Find the 12th term of the arithmetic progression \\(3, 7, 11, ...\\).",
+    "options": ["47", "46", "45", "44", "43"],
+    "answer": "47"
+  },
+  {
+    "id": 16010,
+    "topic": "SEQUENCE AND SERIES",
+    "examStyle": "WAEC",
+    "question": "Determine the sum to infinity of a geometric series with first term 8 and common ratio \\(\\frac{1}{4}\\).",
+    "options": ["10.67", "8", "12", "9.5", "11"],
+    "answer": "10.67"
+  },
+  {
+    "id": 16011,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "WAEC",
+    "question": "Solve the inequality \\(3x - 5 > 7\\) and represent the solution graphically.",
+    "options": ["x > 4", "x < 4", "x ≥ 4", "x ≤ 4", "x = 4"],
+    "answer": "x > 4"
+  },
+  {
+    "id": 16012,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "JAMB",
+    "question": "Solve the simultaneous inequalities: \\(2x + 3 /leq 7\\) and \\(x - 4 > -1\\).",
+    "options": ["1 ≤ x < 3", "x < 1 or x > 3", "1 ≤ x ≤ 3", "x > 1 and x < 3", "x ≤ 1 or x ≥ 3"],
+    "answer": "1 ≤ x < 3"
+  },
+  {
+    "id": 16013,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "NECO",
+    "question": "Find the range of \\(x\\) satisfying \\(5 - 2x /geq 1\\).",
+    "options": ["x ≤ 2", "x ≥ 2", "x < 2", "x > 2", "x = 2"],
+    "answer": "x ≤ 2"
+  },
+  {
+    "id": 16014,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "WAEC",
+    "question": "Solve the inequality \\(2x - 3 < 5\\) and illustrate with a number line.",
+    "options": ["x < 4", "x > 4", "x ≤ 4", "x ≥ 4", "x = 4"],
+    "answer": "x < 4"
+  },
+  {
+    "id": 16015,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "JAMB",
+    "question": "Find values of \\(x\\) such that \\(1/3 x - 2 /leq 4\\).",
+    "options": ["x ≤ 18", "x ≥ 18", "x < 18", "x > 18", "x = 18"],
+    "answer": "x ≤ 18"
+  },
+  {
+    "id": 16016,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "NECO",
+    "question": "Solve \\(4 - 5x > 9\\) for \\(x\\).",
+    "options": ["x < -1", "x > -1", "x ≤ -1", "x ≥ -1", "x = -1"],
+    "answer": "x < -1"
+  },
+  {
+    "id": 16017,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "WAEC",
+    "question": "Solve the inequality \\(3x + 7 /leq 2x + 10\\).",
+    "options": ["x ≤ 3", "x ≥ 3", "x < 3", "x > 3", "x = 3"],
+    "answer": "x ≤ 3"
+  },
+  {
+    "id": 16018,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "JAMB",
+    "question": "Find the solution set for \\(2x + 5 > 9\\).",
+    "options": ["x > 2", "x < 2", "x ≤ 2", "x ≥ 2", "x = 2"],
+    "answer": "x > 2"
+  },
+  {
+    "id": 16019,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "NECO",
+    "question": "Solve for \\(x\\): \\(-3x + 4 /geq 10\\).",
+    "options": ["x ≤ -2", "x ≥ -2", "x < -2", "x > -2", "x = -2"],
+    "answer": "x ≤ -2"
+  },
+  {
+    "id": 16020,
+    "topic": "LINEAR INEQUALITIES",
+    "examStyle": "WAEC",
+    "question": "If \\(x - 3 < 7\\), find the range of values for \\(x\\).",
+    "options": ["x < 10", "x > 10", "x ≤ 10", "x ≥ 10", "x = 10"],
+    "answer": "x < 10"
+  },
+  {
+    "id": 17001,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "WAEC",
+    "question": "Prove the identity \\(\\sin 2A = 2 \\sin A \\cos A\\) using the sum formula for sine, showing each proof step.",
+    "options": [
+      "Sum formula for sine",
+      "Difference formula",
+      "Pythagorean identity",
+      "Double angle cosine formula",
+      "Product to sum formula"
+    ],
+    "answer": "Sum formula for sine"
+  },
+  {
+    "id": 17002,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "JAMB",
+    "question": "Given \\(\\sin A = \\frac{3}{5}\\) and A is acute, find \\(\\cos 2A\\) using double angle identities.",
+    "options": [
+      "\\( \\frac{7}{25} \\)",
+      "\\( \\frac{5}{25} \\)",
+      "\\( \\frac{9}{25} \\)",
+      "\\( \\frac{8}{25} \\)",
+      "\\( \\frac{16}{25} \\)"
+    ],
+    "answer": "\\( \\frac{7}{25} \\)"
+  },
+  {
+    "id": 17003,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "NECO",
+    "question": "Express \\(\\cos^{3} A\\) in terms of \\(\\cos 3A\\) and \\(\\cos A\\).",
+    "options": [
+      "\\( \\frac{3 \\cos A + \\cos 3A}{4} \\)",
+      "\\( \\frac{\\cos 3A - 3 \\cos A}{4} \\)",
+      "\\( \\frac{3 \\cos 3A + \\cos A}{4} \\)",
+      "\\( \\frac{3 \\cos A - \\cos 3A}{4} \\)",
+      "\\( \\frac{\\cos A + 3 \\cos 3A}{4} \\)"
+    ],
+    "answer": "\\( \\frac{3 \\cos A + \\cos 3A}{4} \\)"
+  },
+  {
+    "id": 17004,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "WAEC",
+    "question": "Prove the formula \\(\\tan(A + B) = \\frac{\\tan A + \\tan B}{1 - \\tan A \\tan B}\\) stepwise.",
+    "options": [
+      "Using sine and cosine sum formulas",
+      "Using Pythagorean identities",
+      "By direct substitution",
+      "Using double angle identities",
+      "Using reciprocal identities"
+    ],
+    "answer": "Using sine and cosine sum formulas"
+  },
+  {
+    "id": 17005,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "JAMB",
+    "question": "Find \\(\\sin 75^{\\circ}\\) using angle addition formula.",
+    "options": [
+      "\\( \\frac{\\sqrt{6} + \\sqrt{2}}{4} \\)",
+      "\\( \\frac{\\sqrt{6} - \\sqrt{2}}{4} \\)",
+      "\\( \\frac{\\sqrt{3} + 1}{2} \\)",
+      "\\( \\frac{1 - \\sqrt{3}}{2} \\)",
+      "\\( \\frac{\\sqrt{3}}{2} \\)"
+    ],
+    "answer": "\\( \\frac{\\sqrt{6} + \\sqrt{2}}{4} \\)"
+  },
+  {
+    "id": 17006,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "NECO",
+    "question": "If \\(\\sin A = \\frac{5}{13}\\), find \\(\\tan A\\) given A is acute.",
+    "options": [
+      "\\( \\frac{5}{12} \\)",
+      "\\( \\frac{12}{5} \\)",
+      "\\( \\frac{8}{5} \\)",
+      "\\( \\frac{5}{8} \\)",
+      "\\( \\frac{12}{13} \\)"
+    ],
+    "answer": "\\( \\frac{5}{12} \\)"
+  },
+  {
+    "id": 17007,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "WAEC",
+    "question": "Prove the identity \\(1 + \\tan^{2} A = \\sec^{2} A\\).",
+    "options": [
+      "Using Pythagorean identity",
+      "Using sum formula",
+      "Using difference formula",
+      "Using product to sum",
+      "Using cotangent identity"
+    ],
+    "answer": "Using Pythagorean identity"
+  },
+  {
+    "id": 17008,
+    "topic": "TRIGONOMETRY III",
+    "examStyle": "JAMB",
+    "question": "Simplify \\(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\\) fully.",
+    "options": [
+      "\\(\\csc A\\)",
+      "\\(\\sec A\\)",
+      "\\(\\cot A\\)",
+      "\\(\\tan A\\)",
+      "\\(\\sin A + \\cos A\\)"
+    ],
+    "answer": "\\(\\csc A\\)"
+  },
+  {
+    "id": 17009,
+    "topic": "ANGLES OF ELEVATION AND DEPRESSION",
+    "examStyle": "WAEC",
+    "question": "From a point 40m high, the angle of depression of a car on the ground is 30°. Calculate the distance of the car from the base of the point.",
+    "options": ["69.28 m", "80 m", "50 m", "46.18 m", "65 m"],
+    "answer": "69.28 m"
+  },
+  {
+    "id": 17010,
+    "topic": "ANGLES OF ELEVATION AND DEPRESSION",
+    "examStyle": "JAMB",
+    "question": "The angle of elevation to the top of a tower is 60° from a point 30 m away from its base. Find the height of the tower.",
+    "options": ["51.96 m", "45 m", "60 m", "30 m", "40 m"],
+    "answer": "51.96 m"
+  },
+  {
+    "id": 18001,
+    "topic": "BEARINGS",
+    "examStyle": "WAEC",
+    "question": "A ship sails from point A on a bearing of 045° for 20 km, then changes course to a bearing of 120° and sails another 15 km. Find the ship’s resultant displacement and bearing from point A.",
+    "options": ["20 km, 75°", "25 km, 80°", "26.48 km, 75.2°", "27 km, 70°", "23 km, 78°"],
+    "answer": "26.48 km, 75.2°"
+  },
+  {
+    "id": 18002,
+    "topic": "BEARINGS",
+    "examStyle": "JAMB",
+    "question": "Two towns, A and B, are 50 km apart on a bearing of 060°. A plane flies from A on a bearing of 105° for 30 km and then flies directly to B. Calculate the distance from the plane’s position to town B.",
+    "options": ["28.3 km", "26.1 km", "30 km", "25 km", "27 km"],
+    "answer": "26.1 km"
+  },
+  {
+    "id": 18003,
+    "topic": "BEARINGS",
+    "examStyle": "NECO",
+    "question": "From town P, a ship sets off on a bearing of 040° and travels 12 km. It then turns to a bearing of 100° and travels 15 km. Find the distance of the ship from town P.",
+    "options": ["16 km", "18 km", "20 km", "17 km", "19 km"],
+    "answer": "16 km"
+  },
+  {
+    "id": 18004,
+    "topic": "BEARINGS",
+    "examStyle": "WAEC",
+    "question": "On a map, two points X and Y are 8 cm apart. The map scale is 1:125,000. If the bearing of Y from X is 150°, calculate the actual distance and compass direction.",
+    "options": ["10 km, S 30° E", "12 km, S 60° E", "8 km, S 50° E", "6 km, S 40° E", "14 km, S 20° E"],
+    "answer": "10 km, S 30° E"
+  },
+  {
+    "id": 18005,
+    "topic": "BEARINGS",
+    "examStyle": "JAMB",
+    "question": "A plane flies 80 km at a bearing of 070° and then 160 km at 130°. Find the resultant distance and bearing to the starting point.",
+    "options": ["220 km, 100°", "180 km, 120°", "210 km, 110°", "200 km, 115°", "230 km, 105°"],
+    "answer": "220 km, 100°"
+  },
+  {
+    "id": 18006,
+    "topic": "BEARINGS",
+    "examStyle": "NECO",
+    "question": "A boat is located 45 km from point A on a bearing of 080° and 35 km from point B on a bearing of 210°. Calculate the distance between A and B.",
+    "options": ["60 km", "65 km", "70 km", "55 km", "75 km"],
+    "answer": "60 km"
+  },
+  {
+    "id": 18007,
+    "topic": "BEARINGS",
+    "examStyle": "WAEC",
+    "question": "Two ships depart from the same point. Ship Q takes a bearing of 110° and travels 30 km. Ship R takes a bearing of 160° and travels 40 km. Find the distance between the two ships.",
+    "options": ["45 km", "35 km", "38 km", "50 km", "40 km"],
+    "answer": "45 km"
+  },
+  {
+    "id": 18008,
+    "topic": "BEARINGS",
+    "examStyle": "JAMB",
+    "question": "Find the bearing of point P from Q if Q is located 20 km at a bearing of 060° from P, and P is located 15 km away on a bearing of 240° from Q.",
+    "options": ["240°", "060°", "120°", "300°", "210°"],
+    "answer": "240°"
+  },
+  {
+    "id": 18009,
+    "topic": "BEARINGS",
+    "examStyle": "NECO",
+    "question": "From a lighthouse, two boats are spotted on bearings 045° and 120°, and their distances are 15 km and 20 km, respectively. Calculate the direct distance between the two boats.",
+    "options": ["21 km", "18 km", "22 km", "19 km", "20 km"],
+    "answer": "21 km"
+  },
+  {
+    "id": 18010,
+    "topic": "BEARINGS",
+    "examStyle": "WAEC",
+    "question": "A helicopter flies from an airport on a bearing of 035° for 25 km, then changes course to a bearing of 095° for 15 km. Find the helicopter’s position relative to the airport.",
+    "options": ["30.5 km, 65°", "32 km, 70°", "28 km, 60°", "31 km, 68°", "29 km, 63°"],
+    "answer": "30.5 km, 65°"
+  },
+  {
+    "id": 18011,
+    "topic": "PROBABILITY",
+    "examStyle": "WAEC",
+    "question": "A box contains 3 red, 4 blue, and 5 green balls. Two balls are drawn at random without replacement. Find the probability both are red.",
+    "options": ["3/55", "3/22", "1/15", "6/55", "2/15"],
+    "answer": "6/55"
+  },
+  {
+    "id": 18012,
+    "topic": "PROBABILITY",
+    "examStyle": "JAMB",
+    "question": "A card is drawn from a standard deck of 52 cards. Find the probability it is a queen or a heart.",
+    "options": ["4/13", "1/4", "16/52", "17/52", "1/2"],
+    "answer": "17/52"
+  },
+  {
+    "id": 18013,
+    "topic": "PROBABILITY",
+    "examStyle": "NECO",
+    "question": "A dice is rolled twice. Find the probability the sum of the faces is 7.",
+    "options": ["1/6", "1/12", "1/8", "1/9", "1/5"],
+    "answer": "1/6"
+  },
+  {
+    "id": 18014,
+    "topic": "PROBABILITY",
+    "examStyle": "WAEC",
+    "question": "From a bag containing 6 white and 4 black balls, three balls are drawn without replacement. Find the probability that exactly two are white.",
+    "options": ["27/60", "9/20", "1/2", "3/10", "3/20"],
+    "answer": "27/60"
+  },
+  {
+    "id": 18015,
+    "topic": "PROBABILITY",
+    "examStyle": "JAMB",
+    "question": "In a class, 60% of students passed Mathematics and 40% passed English. If 20% failed both, find the probability a student passed both subjects.",
+    "options": ["0.2", "0.3", "0.4", "0.5", "0.6"],
+    "answer": "0.2"
+  },
+  {
+    "id": 18016,
+    "topic": "PROBABILITY",
+    "examStyle": "NECO",
+    "question": "If the probability of rain tomorrow is 0.7, find the probability it does not rain.",
+    "options": ["0.3", "0.4", "0.2", "0.1", "0.7"],
+    "answer": "0.3"
+  },
+  {
+    "id": 18017,
+    "topic": "PROBABILITY",
+    "examStyle": "WAEC",
+    "question": "A bag contains 3 red and 5 blue balls. Two balls are drawn with replacement. Find the probability both are blue.",
+    "options": ["25/64", "10/64", "1/4", "9/16", "3/8"],
+    "answer": "25/64"
+  },
+  {
+    "id": 18018,
+    "topic": "PROBABILITY",
+    "examStyle": "JAMB",
+    "question": "A box has 4 defective and 6 non-defective bulbs. If two bulbs are selected at random, find the probability both are non-defective.",
+    "options": ["1/3", "3/5", "2/5", "3/10", "1/2"],
+    "answer": "3/5"
+  },
+  {
+    "id": 18019,
+    "topic": "PROBABILITY",
+    "examStyle": "NECO",
+    "question": "A bag contains 2 red, 3 blue, and 5 yellow balls. One ball is drawn at random. Find the probability it is not red.",
+    "options": ["8/10", "1/10", "2/10", "3/10", "5/10"],
+    "answer": "8/10"
+  },
+  {
+    "id": 18020,
+    "topic": "PROBABILITY",
+    "examStyle": "WAEC",
+    "question": "Two dice are rolled. Find the probability of getting a double and a sum greater than 10.",
+    "options": ["1/36", "1/18", "1/12", "1/6", "1/9"],
+    "answer": "1/36"
+  },
+  {
+    "id": 19001,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Prove using coordinate geometry that the triangle with vertices A(3,4), B(7,8), and C(3,8) is isosceles.",
+    "options": [
+      "Calculate distances AB, BC, AC and show two equal sides",
+      "Calculate slopes and show two sides perpendicular",
+      "Calculate gradients and show three sides equal",
+      "Use midpoint formula"
+    ],
+    "answer": "Calculate distances AB, BC, AC and show two equal sides"
+  },
+  {
+    "id": 19002,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Find the equation of the line passing through points P(2,3) and Q(5,7).",
+    "options": [
+      "y = 4/3 x + 1/3",
+      "y = 3/4 x + 1/2",
+      "y = 2x + 1",
+      "y = 3x - 4"
+    ],
+    "answer": "y = 4/3 x + 1/3"
+  },
+  {
+    "id": 19003,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "The points A(1,2), B(3,-4), and C(k,6) are colinear. Find the value of k.",
+    "options": ["-1", "5", "3", "7", "-3"],
+    "answer": "-1"
+  },
+  {
+    "id": 19004,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Find the midpoint of the line segment joining A(-2,4) and B(6,-8).",
+    "options": ["(2, -2)", "(3, -4)", "(2, 3)", "(1, 1)", "(3, -1)"],
+    "answer": "(2, -2)"
+  },
+  {
+    "id": 19005,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Find the distance between points A(1,1) and B(4,5).",
+    "options": ["5", "6", "4", "7", "3"],
+    "answer": "5"
+  },
+  {
+    "id": 19006,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "Show that the points A(1,2), B(4,6), and C(5,7) form a right-angled triangle.",
+    "options": [
+      "Calculate squared lengths and verify Pythagoras theorem",
+      "Calculate gradients and check perpendicularity",
+      "Calculate area",
+      "Check isosceles property"
+    ],
+    "answer": "Calculate squared lengths and verify Pythagoras theorem"
+  },
+  {
+    "id": 19007,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Find the equation of the perpendicular bisector of the line segment joining points P(2,3) and Q(6,7).",
+    "options": [
+      "x + y = 7",
+      "x - y = -1",
+      "2x - y = 1",
+      "x + 2y = 5"
+    ],
+    "answer": "x + y = 7"
+  },
+  {
+    "id": 19008,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Determine the coordinates of the point dividing the line segment joining A(3,4) and B(7,8) in the ratio 2:3.",
+    "options": ["(5,6)", "(6,7)", "(4,5)", "(3,5)", "(7,4)"],
+    "answer": "(5,6)"
+  },
+  {
+    "id": 19009,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "Find the area of the triangle with vertices A(1,2), B(3,5), and C(5,7) using coordinate geometry formula.",
+    "options": ["3", "4", "2", "5", "6"],
+    "answer": "3"
+  },
+  {
+    "id": 19010,
+    "topic": "COORDINATE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Prove that the quadrilateral with vertices A(1,1), B(5,1), C(5,6) and D(1,6) is a rectangle.",
+    "options": [
+      "Show opposite sides equal and adjacent sides perpendicular",
+      "Show all sides equal",
+      "Show diagonals bisect",
+      "Calculate area"
+    ],
+    "answer": "Show opposite sides equal and adjacent sides perpendicular"
+  },
+  {
+    "id": 19011,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Find the equation of the circle with center at (3,4) and radius 5.",
+    "options": [
+      "\\( (x-3)^{2} + (y-4)^{2} = 25 \\)",
+      "\\( (x+3)^{2} + (y+4)^{2} = 25 \\)",
+      "\\( (x-3)^{2} + (y-4)^{2} = 5 \\)",
+      "\\( (x+3)^{2} + (y-4)^{2} = 25 \\)"
+    ],
+    "answer": "\\( (x-3)^{2} + (y-4)^{2} = 25 \\)"
+  },
+  {
+    "id": 19012,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "If the circle has equation \\(x^{2} + y^{2} - 4x + 6y - 12 = 0\\), find its center and radius.",
+    "options": [
+      "Center (2,-3), radius 7",
+      "Center (-2,3), radius 7",
+      "Center (2,3), radius 5",
+      "Center (-2,-3), radius 5"
+    ],
+    "answer": "Center (2,-3), radius 7"
+  },
+  {
+    "id": 19013,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "Prove that the tangent at the point (x₁,y₁) on the circle \\(x^{2} + y^{2} = r^{2}\\) is \\(x x₁ + y y₁ = r^{2}\\).",
+    "options": [
+      "Using the radius perpendicular to tangent",
+      "Using gradient method",
+      "Using equation substitution",
+      "Using a geometric argument"
+    ],
+    "answer": "Using the radius perpendicular to tangent"
+  },
+  {
+    "id": 19014,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Find the length of the chord of the circle \\(x^{2} + y^{2} = 25\\) intercepted by the line \\(y = 3x + 4\\).",
+    "options": [
+      "6 units",
+      "8 units",
+      "9 units",
+      "7 units"
+    ],
+    "answer": "6 units"
+  },
+  {
+    "id": 19015,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Find the equation of the circle passing through points (1,2), (3,0), and (0,1).",
+    "options": [
+      "\\(x^{2} + y^{2} - 2x - 3y + 1 = 0\\)",
+      "\\(x^{2} + y^{2} + 2x + 3y - 1 = 0\\)",
+      "\\(x^{2} + y^{2} - 3x - 2y + 1 = 0\\)",
+      "\\(x^{2} + y^{2} + 3x + 2y - 1 = 0\\)"
+    ],
+    "answer": "\\(x^{2} + y^{2} - 2x - 3y + 1 = 0\\)"
+  },
+  {
+    "id": 19016,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "Prove that the angle subtended by a diameter of a circle is a right angle.",
+    "options": [
+      "Using cyclic quadrilateral property",
+      "Using arc subtended",
+      "Using Pythagoras theorem",
+      "Using alternate segment theorem"
+    ],
+    "answer": "Using cyclic quadrilateral property"
+  },
+  {
+    "id": 19017,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "The radius of a circle is 7 cm. Find the length of the tangent from a point 10 cm from the center.",
+    "options": ["7.94 cm", "8.14 cm", "8.00 cm", "7.50 cm"],
+    "answer": "7.94 cm"
+  },
+  {
+    "id": 19018,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "JAMB",
+    "question": "Find the center and radius of the circle \\( (x-1)^2 + (y+2)^2 = 16 \\).",
+    "options": [
+      "Center (1,-2), radius 4",
+      "Center (-1,2), radius 4",
+      "Center (1,2), radius 8",
+      "Center (-1,-2), radius 8"
+    ],
+    "answer": "Center (1,-2), radius 4"
+  },
+  {
+    "id": 19019,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "NECO",
+    "question": "If a chord of length 24 cm is 7 cm from the center of a circle, find the radius of the circle.",
+    "options": ["25 cm", "26 cm", "24 cm", "23 cm"],
+    "answer": "25 cm"
+  },
+  {
+    "id": 19020,
+    "topic": "CIRCLE GEOMETRY",
+    "examStyle": "WAEC",
+    "question": "Prove that the perpendicular from the center of the circle to a chord bisects the chord.",
+    "options": [
+      "Using congruent triangles",
+      "Using similarity",
+      "Using alternate angles",
+      "Using circle theorems"
+    ],
+    "answer": "Using congruent triangles"
+  },
+  {
+    "id": 20001,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "WAEC",
+    "question": "If $5000 is invested at 6% simple interest per annum, calculate the total amount after 4 years with full solution.",
+    "options": ["$6200", "$6300", "$6500", "$6400", "$6000"],
+    "answer": "$6200"
+  },
+  {
+    "id": 20002,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "JAMB",
+    "question": "Calculate the amount on $8000 invested at 5% simple interest for 3 years.",
+    "options": ["$9200", "$9600", "$11200", "$13000", "$10000"],
+    "answer": "$9200"
+  },
+  {
+    "id": 20003,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "NECO",
+    "question": "Find the interest earned on a principal of $10000 at 4% simple interest rate after 7 years.",
+    "options": ["$2800", "$3000", "$2500", "$3500", "$2700"],
+    "answer": "$2800"
+  },
+  {
+    "id": 20004,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "WAEC",
+    "question": "An amount of $6000 is invested at 3% simple interest per annum for 2 years and 6 months. Find the interest.",
+    "options": ["$450", "$480", "$500", "$480", "$420"],
+    "answer": "$450"
+  },
+  {
+    "id": 20005,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "JAMB",
+    "question": "Calculate the maturity value of $15000 invested at 8% simple interest for 5 years.",
+    "options": ["$21000", "$18000", "$21000", "$20000", "$22000"],
+    "answer": "$21000"
+  },
+  {
+    "id": 20006,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "NECO",
+    "question": "If $9000 earns $1260 interest in 4 years under simple interest, find the rate per annum.",
+    "options": ["3.5%", "4%", "3%", "3.8%", "4.2%"],
+    "answer": "3.5%"
+  },
+  {
+    "id": 20007,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "WAEC",
+    "question": "John borrowed $2000 at 7% simple interest. Calculate the total amount to be paid after 3 years.",
+    "options": ["$2420", "$2300", "$2500", "$2600", "$2100"],
+    "answer": "$2420"
+  },
+  {
+    "id": 20008,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "JAMB",
+    "question": "Calculate the simple interest earned on $5000 after 9 months at a rate of 5% per annum.",
+    "options": ["$187.50", "$190.50", "$200.00", "$180.00", "$195.00"],
+    "answer": "$187.50"
+  },
+  {
+    "id": 20009,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "NECO",
+    "question": "How long will it take for $4000 to earn $320 interest at 4% simple interest per annum?",
+    "options": ["2 years", "3 years", "4 years", "1 year", "5 years"],
+    "answer": "2 years"
+  },
+  {
+    "id": 20010,
+    "topic": "ARITHMETIC FINANCE",
+    "examStyle": "WAEC",
+    "question": "Find the principal invested if $1800 is earned as interest in 3 years at 5% simple interest per annum.",
+    "options": ["$12000", "$11000", "$13000", "$14000", "$10000"],
+    "answer": "$12000"
+  },
+  {
+    "id": 20011,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "WAEC",
+    "question": "Calculate the difference in time between two places with longitudes 45°E and 90°W.",
+    "options": ["9 hours", "6 hours", "7 hours", "8 hours", "10 hours"],
+    "answer": "9 hours"
+  },
+  {
+    "id": 20012,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "JAMB",
+    "question": "Determine the local time at a place located at 60°E when the Greenwich Mean Time is 12 noon.",
+    "options": ["4 pm", "3 pm", "2 pm", "6 pm", "12 midnight"],
+    "answer": "4 pm"
+  },
+  {
+    "id": 20013,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "NECO",
+    "question": "A ship sails from 30°W to 60°E. Find the total degrees of longitude covered and the time difference.",
+    "options": [
+      "90°, 6 hours",
+      "90°, 7 hours",
+      "100°, 6 hours",
+      "90°, 5 hours",
+      "85°, 7 hours"
+    ],
+    "answer": "90°, 6 hours"
+  },
+  {
+    "id": 20014,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "WAEC",
+    "question": "Find the latitude of a point if the length of a degree of longitude at that latitude is 80 km. Given the equatorial length of a degree is approximately 111 km.",
+    "options": ["36.5°", "40°", "37.5°", "35°", "38°"],
+    "answer": "36.5°"
+  },
+  {
+    "id": 20015,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "JAMB",
+    "question": "If a location at 90°E has local time 9 pm, what is the Greenwich Mean Time?",
+    "options": ["3 pm", "12 noon", "3 am", "9 am", "6 pm"],
+    "answer": "3 pm"
+  },
+  {
+    "id": 20016,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "NECO",
+    "question": "Calculate the time difference between two cities located at 75°W and 105°E.",
+    "options": ["12 hours", "10 hours", "11 hours", "9 hours", "13 hours"],
+    "answer": "12 hours"
+  },
+  {
+    "id": 20017,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "WAEC",
+    "question": "Find the distance covered in travelling 10 degrees of latitude.",
+    "options": ["1110 km", "1000 km", "1100 km", "1200 km", "1150 km"],
+    "answer": "1110 km"
+  },
+  {
+    "id": 20018,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "JAMB",
+    "question": "At what latitude is the length of one degree of longitude half of that on the equator?",
+    "options": ["60°", "45°", "30°", "50°", "90°"],
+    "answer": "60°"
+  },
+  {
+    "id": 20019,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "NECO",
+    "question": "Calculate the difference in degrees longitude if the time difference between two places is 5 hours.",
+    "options": ["75°", "60°", "45°", "90°", "100°"],
+    "answer": "75°"
+  },
+  {
+    "id": 20020,
+    "topic": "LONGITUDE AND LATITUDE",
+    "examStyle": "WAEC",
+    "question": "Convert the coordinate 14°30' N to decimal degrees format.",
+    "options": ["14.5°", "14.3°", "13.5°", "15°", "14.25°"],
+    "answer": "14.5°"
+  },
+  {
+    "id": 21001,
+    "topic": "MATRICES",
+    "examStyle": "WAEC",
+    "question": "If \\( A = \\begin{bmatrix} 2 & -1 \\\\ 3 & 4 \\end{bmatrix} \\), find \\( A^{2} \\) and verify if \\( A^{2} - 5A + 6I = 0 \\), where \\( I \\) is the identity matrix.",
+    "options": ["Verified", "Not verified", "Partially true", "Cannot determine", "Invalid"],
+    "answer": "Verified"
+  },
+  {
+    "id": 21002,
+    "topic": "MATRICES",
+    "examStyle": "JAMB",
+    "question": "Find the inverse of \\( B = \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} \\) and verify \\( BB^{-1} = I \\).",
+    "options": ["\\( \\begin{bmatrix} -2 & 1 \\\\ 1.5 & -0.5 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 2 & -1 \\\\ -3 & 4 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 4 & -2 \\\\ -3 & 1 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 2 & 1 \\\\ -1.5 & 0.5 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} -4 & 3 \\\\ 2 & -1 \\end{bmatrix} \\)"],
+    "answer": "\\( \\begin{bmatrix} -2 & 1 \\\\ 1.5 & -0.5 \\end{bmatrix} \\)"
+  },
+  {
+    "id": 21003,
+    "topic": "MATRICES",
+    "examStyle": "NECO",
+    "question": "If \\( P = \\begin{bmatrix} 1 & 0 & 0 \\\\ 4 & 1 & 0 \\\\ 16 & 4 & 1 \\end{bmatrix} \\), compute \\( P^{2} \\).",
+    "options": ["\\( \\begin{bmatrix} 1 & 0 & 0 \\\\ 8 & 1 & 0 \\\\ 80 & 8 & 1 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 2 & 0 & 0 \\\\ 4 & 2 & 0 \\\\ 16 & 4 & 2 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 1 & 0 & 0 \\\\ 4 & 1 & 0 \\\\ 16 & 4 & 1 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 1 & 4 & 16 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{bmatrix} \\)", "\\( \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix} \\)"],
+    "answer": "\\( \\begin{bmatrix} 1 & 0 & 0 \\\\ 8 & 1 & 0 \\\\ 80 & 8 & 1 \\end{bmatrix} \\)"
+  },
+  {
+    "id": 21004,
+    "topic": "MATRICES",
+    "examStyle": "WAEC",
+    "question": "Find the determinant of \\( M = \\begin{bmatrix} 3 & 2 \\\\ 5 & 7 \\end{bmatrix} \\) and use it to determine if \\( M \\) is invertible.",
+    "options": ["Determinant = 11, invertible", "Determinant = -29, invertible", "Determinant = 29, invertible", "Determinant = 0, not invertible", "Determinant = 1, invertible"],
+    "answer": "Determinant = 11, invertible"
+  },
+  {
+    "id": 21005,
+    "topic": "MATRICES",
+    "examStyle": "JAMB",
+    "question": "Given \\( A = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\), find \\( A^{4} \\).",
+    "options": ["\\( I \\)", "\\( -I \\)", "\\( A^{2} \\)", "\\( 0 \\)", "\\( 2I \\)"],
+    "answer": "\\( I \\)"
+  },
+  {
+    "id": 21006,
+    "topic": "MATRICES",
+    "examStyle": "NECO",
+    "question": "If \\( B = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} \\), show that \\( (B^{T})^{-1} = (B^{-1})^{T} \\).",
+    "options": ["True for invertible matrices", "True for all matrices", "False", "Only for symmetric matrices", "Only for diagonal matrices"],
+    "answer": "True for invertible matrices"
+  },
+  {
+    "id": 21007,
+    "topic": "MATRICES",
+    "examStyle": "WAEC",
+    "question": "Write down the adjoint of \\( C = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix} \\).",
+    "options": [
+      "\\( \\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 2 & -1 \\\\ 3 & 4 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 4 & 3 \\\\ 1 & 2 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} -4 & 3 \\\\ 1 & -2 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 3 & 2 \\\\ 4 & 1 \\end{bmatrix} \\)"
+    ],
+    "answer": "\\( \\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix} \\)"
+  },
+  {
+    "id": 21008,
+    "topic": "MATRICES",
+    "examStyle": "JAMB",
+    "question": "Let \\( D = \\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{bmatrix} \\). Find the determinant of \\( D \\).",
+    "options": ["1", "-1", "2", "3", "0"],
+    "answer": "1"
+  },
+  {
+    "id": 21009,
+    "topic": "MATRICES",
+    "examStyle": "NECO",
+    "question": "Solve for \\( X \\) if \\( AX = I \\), where \\( A = \\begin{bmatrix} 0 & 1 \\\\ -1 & 0 \\end{bmatrix} \\) and \\( I \\) is the identity matrix.",
+    "options": [
+      "\\( \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 0 & 1 \\\\ -1 & 0 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} -1 & 0 \\\\ 0 & -1 \\end{bmatrix} \\)"
+    ],
+    "answer": "\\( \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\)"
+  },
+  {
+    "id": 21010,
+    "topic": "MATRICES",
+    "examStyle": "WAEC",
+    "question": "If \\( A \\) and \\( B \\) are 2\\( \\times \\)2 matrices such that \\( AB = BA \\), verify with example.",
+    "options": [
+      "Yes, true for diagonal matrices",
+      "No, no matrices commute",
+      "Yes, true for all matrices",
+      "Only true for identity matrices",
+      "True for zero matrices"
+    ],
+    "answer": "Yes, true for diagonal matrices"
+  },
+  {
+    "id": 21011,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "WAEC",
+    "question": "Find the derivative of \\( f(x) = 3x^{3} - 5x^{2} + 6x - 2 \\) showing each differentiation step.",
+    "options": [
+      "\\( 9x^{2} - 10x + 6 \\)",
+      "\\( 3x^{2} - 10x + 6 \\)",
+      "\\( 9x^{3} - 10x^{2} + 6x \\)",
+      "\\( 6x^{2} - 10x + 6 \\)",
+      "\\( 3x^{2} - 5x + 6 \\)"
+    ],
+    "answer": "\\( 9x^{2} - 10x + 6 \\)"
+  },
+  {
+    "id": 21012,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "JAMB",
+    "question": "Differentiate \\( y = \\sin x \\cdot \\cos x \\) using product and chain rules.",
+    "options": [
+      "\\( \\cos^{2} x - \\sin^{2} x \\)",
+      "\\( \\sin^{2} x - \\cos^{2} x \\)",
+      "\\( \\sin x + \\cos x \\)",
+      "\\( \\cos x + \\sin x \\)",
+      "\\( \\cos 2x \\)"
+    ],
+    "answer": "\\( \\cos^{2} x - \\sin^{2} x \\)"
+  },
+  {
+    "id": 21013,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "NECO",
+    "question": "Find the point on the curve \\( y = x^{2} - 4x + 3 \\) where the gradient is zero.",
+    "options": ["x = 2", "x = 1", "x = 3", "x = 4", "x = 0"],
+    "answer": "x = 2"
+  },
+  {
+    "id": 21014,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "WAEC",
+    "question": "Calculate \\( \\frac{dy}{dx} \\) if \\( y = \\frac{3x + 5}{2x - 1} \\) applying quotient rule.",
+    "options": [
+      "\\( \\frac{13}{(2x -1)^{2}} \\)",
+      "\\( \\frac{ \\cdots }{\\cdots} \\)",
+      "\\( \\frac{7}{(2x -1)} \\)",
+      "\\( \\frac{1}{(2x -1)} \\)",
+      "\\( \\frac{10}{(2x - 1)^{2}} \\)"
+    ],
+    "answer": "\\( \\frac{13}{(2x -1)^{2}} \\)"
+  },
+  {
+    "id": 21015,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "JAMB",
+    "question": "Find \\( \\frac{d}{dx} [x^{3} \\sin x] \\) using product rule.",
+    "options": [
+      "\\( 3x^{2} \\sin x + x^{3} \\cos x \\)",
+      "\\( 3x^{2} \\cos x + x^{3} \\sin x \\)",
+      "\\( 3x^{2} \\sin x - x^{3} \\cos x \\)",
+      "\\( 3x^{3} \\cos x + x^{2} \\sin x \\)",
+      "\\( 3x^{2} \\sin x + x^{2} \\cos x \\)"
+    ],
+    "answer": "\\( 3x^{2} \\sin x + x^{3} \\cos x \\)"
+  },
+  {
+    "id": 21016,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "NECO",
+    "question": "Find the second derivative \\( \\frac{d^{2}y}{dx^{2}} \\) if \\( y = 4x^{3} - 5x^{2} + 6x -1 \\).",
+    "options": [
+      "\\( 24x - 10 \\)",
+      "\\( 12x - 10 \\)",
+      "\\( 24x^{2} - 10x \\)",
+      "\\( 12x^{2} - 10x \\)",
+      "\\( 24x - 5 \\)"
+    ],
+    "answer": "\\( 24x - 10 \\)"
+  },
+  {
+    "id": 21017,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "WAEC",
+    "question": "Differentiate \\( y = e^{2x} \\sin 3x \\) using product and chain rules.",
+    "options": [
+      "\\( 2e^{2x} \\sin 3x + 3e^{2x} \\cos 3x \\)",
+      "\\( e^{2x} (2 \\sin 3x + 3 \\cos 3x) \\)",
+      "\\( 2e^{2x} \\cos 3x + 3e^{2x} \\sin 3x \\)",
+      "\\( e^{2x} \\sin 3x \\)",
+      "\\( 3e^{2x} \\sin 3x + 2e^{2x} \\cos 3x \\)"
+    ],
+    "answer": "\\( 2e^{2x} \\sin 3x + 3e^{2x} \\cos 3x \\)"
+  },
+  {
+    "id": 21018,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "JAMB",
+    "question": "Find the critical points of \\( y = x^{3} - 3x^{2} + 4 \\).",
+    "options": [
+      "x = 0 and x = 2",
+      "x = 1 and x = 2",
+      "x = -1 and x = 2",
+      "x = 1 and x = -2",
+      "x = 0 and x = 1"
+    ],
+    "answer": "x = 0 and x = 2"
+  },
+  {
+    "id": 21019,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "NECO",
+    "question": "Differentiate implicitly and find \\( \\frac{dy}{dx} \\) if \\( x^{2} + xy + y^{2} = 7 \\).",
+    "options": [
+      "\\( \\frac{ -2x - y }{ x + 2y } \\)",
+      "\\( \\frac{ 2x + y }{ x - 2y } \\)",
+      "\\( \\frac{ -x + 2y }{ y - x } \\)",
+      "\\( \\frac{ x + 2y }{ -2x - y } \\)",
+      "\\( \\frac{ x - y }{ 2x + y } \\)"
+    ],
+    "answer": "\\( \\frac{ -2x - y }{ x + 2y } \\)"
+  },
+  {
+    "id": 21020,
+    "topic": "DIFFERENTIAL CALCULUS",
+    "examStyle": "WAEC",
+    "question": "Find the equation of the tangent to the curve \\( y = x^{2} + 3x + 2 \\) at \\( x = 1 \\).",
+    "options": [
+      "\\( y = 5x + 4 \\)",
+      "\\( y = 2x + 3 \\)",
+      "\\( y = 5x - 2 \\)",
+      "\\( y = 3x + 2 \\)",
+      "\\( y = 4x + 5 \\)"
+    ],
+    "answer": "\\( y = 5x + 4 \\)"
+  },
+  {
+    "id": 22001,
+    "topic": "INTEGRATION",
+    "examStyle": "WAEC",
+    "question": "Evaluate the integral \\( \\int (3x^{2} - 4x + 5) \\, dx \\) and show each step.",
+    "options": [
+      "\\( x^{3} - 2x^{2} + 5x + C \\)",
+      "\\( 3x^{3} - 2x^{2} + 5x + C \\)",
+      "\\( x^{3} - 4x^{2} + 5x + C \\)",
+      "\\( 3x^{2} - 4x + 5x + C \\)",
+      "\\( x^{3} - 2x^{2} + 4x + C \\)"
+    ],
+    "answer": "\\( x^{3} - 2x^{2} + 5x + C \\)"
+  },
+  {
+    "id": 22002,
+    "topic": "INTEGRATION",
+    "examStyle": "JAMB",
+    "question": "Find \\( \\int x \\sin x \\, dx \\) using integration by parts.",
+    "options": [
+      "\\( -x \\cos x + \\sin x + C \\)",
+      "\\( x \\cos x - \\sin x + C \\)",
+      "\\( -x \\sin x + \\cos x + C \\)",
+      "\\( x \\sin x - \\cos x + C \\)",
+      "\\( -\\cos x + C \\)"
+    ],
+    "answer": "\\( -x \\cos x + \\sin x + C \\)"
+  },
+  {
+    "id": 22003,
+    "topic": "INTEGRATION",
+    "examStyle": "NECO",
+    "question": "Evaluate \\( \\int \\frac{1}{x^{2} + 1} \\, dx \\) where \\(x \\neq 0\\).",
+    "options": [
+      "\\( \\tan^{-1} x + C \\)",
+      "\\( \\cot^{-1} x + C \\)",
+      "\\( \\sec^{-1} x + C \\)",
+      "\\( \\csc^{-1} x + C \\)",
+      "\\( \\sin^{-1} x + C \\)"
+    ],
+    "answer": "\\( \\tan^{-1} x + C \\)"
+  },
+  {
+    "id": 22004,
+    "topic": "INTEGRATION",
+    "examStyle": "WAEC",
+    "question": "Find the definite integral \\( \\int_{0}^{2} (4x - 3) \\, dx \\).",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "5",
+      "7"
+    ],
+    "answer": "6"
+  },
+  {
+    "id": 22005,
+    "topic": "INTEGRATION",
+    "examStyle": "JAMB",
+    "question": "Find \\( \\int e^{3x} \\, dx \\).",
+    "options": [
+      "\\( \\frac{1}{3} e^{3x} + C \\)",
+      "\\( 3 e^{3x} + C \\)",
+      "\\( e^{3x} + C \\)",
+      "\\( \\frac{1}{2} e^{3x} + C \\)",
+      "\\( 2 e^{3x} + C \\)"
+    ],
+    "answer": "\\( \\frac{1}{3} e^{3x} + C \\)"
+  },
+  {
+    "id": 22006,
+    "topic": "INTEGRATION",
+    "examStyle": "NECO",
+    "question": "Evaluate \\( \\int (2x + 1)^3 \\, dx \\) by substitution.",
+    "options": [
+      "\\( \\frac{(2x + 1)^4}{8} + C \\)",
+      "\\( \\frac{(2x + 1)^4}{4} + C \\)",
+      "\\( \\frac{(2x + 1)^3}{3} + C \\)",
+      "\\( \\frac{(2x + 1)^2}{2} + C \\)",
+      "\\( (2x + 1)^4 + C \\)"
+    ],
+    "answer": "\\( \\frac{(2x + 1)^4}{8} + C \\)"
+  },
+  {
+    "id": 22007,
+    "topic": "INTEGRATION",
+    "examStyle": "WAEC",
+    "question": "Determine \\( \\int \\cos^{2} x \\, dx \\) using a suitable identity.",
+    "options": [
+      "\\( \\frac{x}{2} + \\frac{\\sin 2x}{4} + C \\)",
+      "\\( \\frac{x}{2} - \\frac{\\sin 2x}{4} + C \\)",
+      "\\( \\sin x + C \\)",
+      "\\( \\cos x + C \\)",
+      "\\( x + C \\)"
+    ],
+    "answer": "\\( \\frac{x}{2} + \\frac{\\sin 2x}{4} + C \\)"
+  },
+  {
+    "id": 22008,
+    "topic": "INTEGRATION",
+    "examStyle": "JAMB",
+    "question": "Evaluate \\( \\int \\frac{1}{x \\ln x} \\, dx \\).",
+    "options": [
+      "\\( \\ln | \\ln x | + C \\)",
+      "\\( \\ln | x | + C \\)",
+      "\\( \\frac{1}{\\ln x} + C \\)",
+      "\\( \\frac{1}{x} + C \\)",
+      "\\( x \\ln | x | + C \\)"
+    ],
+    "answer": "\\( \\ln | \\ln x | + C \\)"
+  },
+  {
+    "id": 22009,
+    "topic": "INTEGRATION",
+    "examStyle": "NECO",
+    "question": "Find \\( \\int \\frac{dx}{\\sqrt{1 - x^{2}}} \\).",
+    "options": [
+      "\\( \\sin^{-1} x + C \\)",
+      "\\( \\cos^{-1} x + C \\)",
+      "\\( \\tan^{-1} x + C \\)",
+      "\\( \\sec^{-1} x + C \\)",
+      "\\( \\csc^{-1} x + C \\)"
+    ],
+    "answer": "\\( \\sin^{-1} x + C \\)"
+  },
+  {
+    "id": 22010,
+    "topic": "INTEGRATION",
+    "examStyle": "WAEC",
+    "question": "Compute \\( \\int (x^{2} + 3x + 2) \\, dx \\) and provide detailed steps.",
+    "options": [
+      "\\( \\frac{x^{3}}{3} + \\frac{3x^{2}}{2} + 2x + C \\)",
+      "\\( x^{3} + 3x^{2} + 2x + C \\)",
+      "\\( \\frac{x^{3}}{2} + \\frac{3x^{2}}{3} + 2x + C \\)",
+      "\\( x^{3} + x^{2} + 2x + C \\)",
+      "\\( \\frac{x^{3}}{3} + x^{2} + 2x + C \\)"
+    ],
+    "answer": "\\( \\frac{x^{3}}{3} + \\frac{3x^{2}}{2} + 2x + C \\)"
+  },
+  {
+    "id": 22011,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "WAEC",
+    "question": "Given vectors \\( \\vec{a} = 3\\hat{i} + 2\\hat{j} \\) and \\( \\vec{b} = 4\\hat{i} - 3\\hat{j} \\), find \\( \\vec{a} \\cdot \\vec{b} \\).",
+    "options": ["6", "0", "8", "17", "-1"],
+    "answer": "6"
+  },
+  {
+    "id": 22012,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "JAMB",
+    "question": "Find the magnitude of vector \\( \\vec{v} = 5\\hat{i} - 12\\hat{j} \\).",
+    "options": ["13", "12", "10", "17", "14"],
+    "answer": "13"
+  },
+  {
+    "id": 22013,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "NECO",
+    "question": "If \\( \\vec{u} = \\hat{i} + 2\\hat{j} \\) and \\( \\vec{v} = 3\\hat{i} + 4\\hat{j} \\), find \\( \\vec{u} + \\vec{v} \\).",
+    "options": [
+      "\\( 4\\hat{i} + 6\\hat{j} \\)",
+      "\\( 2\\hat{i} + 6\\hat{j} \\)",
+      "\\( 3\\hat{i} + 6\\hat{j} \\)",
+      "\\( 1\\hat{i} + 2\\hat{j} \\)",
+      "\\( 4\\hat{i} + 8\\hat{j} \\)"
+    ],
+    "answer": "\\( 4\\hat{i} + 6\\hat{j} \\)"
+  },
+  {
+    "id": 22014,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "WAEC",
+    "question": "Find the projection of \\( \\vec{a} = 4\\hat{i} + 3\\hat{j} \\) onto \\( \\vec{b} = 8\\hat{i} - 6\\hat{j} \\).",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "answer": "2"
+  },
+  {
+    "id": 22015,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "JAMB",
+    "question": "Find the angle between vectors \\( \\vec{a} = 2\\hat{i} + 3\\hat{j} \\) and \\( \\vec{b} = 5\\hat{i} + 1\\hat{j} \\).",
+    "options": [
+      "46.57°",
+      "54.74°",
+      "60°",
+      "30°",
+      "75°"
+    ],
+    "answer": "46.57°"
+  },
+  {
+    "id": 22016,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "NECO",
+    "question": "Find the determinant of the transformation matrix \\( \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix} \\) and interpret its geometric meaning.",
+    "options": [
+      "5, area scaling by 5",
+      "10, area scaling by 10",
+      "-5, reflection and area scaling",
+      "7, no scaling",
+      "6, rotation"
+    ],
+    "answer": "5, area scaling by 5"
+  },
+  {
+    "id": 22017,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "WAEC",
+    "question": "Find the inverse of the matrix \\( \\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix} \\).",
+    "options": [
+      "\\( \\begin{bmatrix} \\frac{4}{5} & -\\frac{1}{5} \\\\ -\\frac{3}{5} & \\frac{2}{5} \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 4 & 1 \\\\ 3 & 2 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 2 & -1 \\\\ -3 & 4 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} 0.5 & -0.5 \\\\ -0.75 & 0.5 \\end{bmatrix} \\)",
+      "\\( \\begin{bmatrix} -4 & 1 \\\\ 3 & -2 \\end{bmatrix} \\)"
+    ],
+    "answer": "\\( \\begin{bmatrix} \\frac{4}{5} & -\\frac{1}{5} \\\\ -\\frac{3}{5} & \\frac{2}{5} \\end{bmatrix} \\)"
+  },
+  {
+    "id": 22018,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "JAMB",
+    "question": "A vector \\( \\vec{v} = 3\\hat{i} + 4\\hat{j} \\) is rotated by 90° anticlockwise. Find the new vector.",
+    "options": [
+      "\\( -4\\hat{i} + 3\\hat{j} \\)",
+      "\\( 4\\hat{i} - 3\\hat{j} \\)",
+      "\\( 3\\hat{i} - 4\\hat{j} \\)",
+      "\\( -3\\hat{i} - 4\\hat{j} \\)",
+      "\\( 4\\hat{i} + 3\\hat{j} \\)"
+    ],
+    "answer": "\\( -4\\hat{i} + 3\\hat{j} \\)"
+  },
+  {
+    "id": 22019,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "NECO",
+    "question": "Find the image of point \\( (2,3) \\) under the matrix transformation \\( \\begin{bmatrix} 1 & 0 \\\\ 0 & -1 \\end{bmatrix} \\).",
+    "options": [
+      "(2, -3)",
+      "(-2, 3)",
+      "(-2, -3)",
+      "(3, 2)",
+      "(3, -2)"
+    ],
+    "answer": "(2, -3)"
+  },
+  {
+    "id": 22020,
+    "topic": "VECTORS AND TRANSFORMATION",
+    "examStyle": "WAEC",
+    "question": "Verify that the transformation \\( T \\) defined by \\( T(\\vec{x}) = A\\vec{x} \\), where \\( A = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\), is a rotation.",
+    "options": [
+      "True, rotation by 90°",
+      "False",
+      "Rotation by 45°",
+      "Reflection",
+      "Scaling"
+    ],
+    "answer": "True, rotation by 90°"
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+

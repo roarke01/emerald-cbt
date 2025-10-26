@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "title": "Mock Exams Mathematics ",
+    "subject": "Mathematics",
+    "selectedTopics": [
+      "SET"
+    ],
+    "numQuestionsPerTopic": 3,
+    "questions": [
+      {
+        "id": 10001,
+        "topic": "SET",
+        "examStyle": "WAEC",
+        "question": "Let A = {x | x is a multiple of 3 and less than 30} and B = {x | x is an even number and less than 30}. Find A ∩ B and prove that it is a subset of B.",
+        "options": [
+          "{6, 12, 18, 24}",
+          "{3, 6, 9}",
+          "{2,4,6,8}",
+          "{}"
+        ],
+        "answer": "{6, 12, 18, 24}"
+      },
+      {
+        "id": 10002,
+        "topic": "SET",
+        "examStyle": "JAMB",
+        "question": "If the universal set U = {1, 2, ..., 20}, A = {all primes less than 20} and B = {multiples of 4 less than 20}, prove that A ∩ B = ∅.",
+        "options": [
+          "True",
+          "False",
+          "Partly true",
+          "Not defined"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 10003,
+        "topic": "SET",
+        "examStyle": "NECO",
+        "question": "In a universal set U with n(U) = 50, if n(A) = 30, n(B) = 25, and n(A ∩ B) = 10, apply the principle of inclusion and exclusion to find n(A ∪ B).",
+        "options": [
+          "45",
+          "55",
+          "40",
+          "35"
+        ],
+        "answer": "45"
+      }
+    ],
+    "examDuration": 60,
+    "numStudents": 50,
+    "studentCodes": [
+      "N2AULK",
+      "28CMXF",
+      "ZPQI9I",
+      "D1KIX5",
+      "UABU21",
+      "6YQQNV",
+      "B4Z3ND",
+      "B8TE64",
+      "1OXHO8",
+      "OU2NHE",
+      "HY43E8",
+      "JBYHYG",
+      "K3ON4G",
+      "534QIL",
+      "K8LBMS",
+      "X3AJLH",
+      "569MX8",
+      "JSZU23",
+      "L8C2P7",
+      "1C2WHU",
+      "L3FX3S",
+      "UGDQ2F",
+      "P2KJID",
+      "NB4CXF",
+      "7DZB0O",
+      "FY63US",
+      "USF8QK",
+      "KXZZSJ",
+      "HTM7WP",
+      "UAEN4J",
+      "2MQOMR",
+      "R2LT0G",
+      "AJ4OWK",
+      "R12JF8",
+      "TQT5PB",
+      "669YCO",
+      "A6BBL8",
+      "F9ARJD",
+      "HAC0K1",
+      "UKQH4Y",
+      "QGUL8D",
+      "4ISJ7N",
+      "DLAQ0N",
+      "03JRU6",
+      "HQCWJ3",
+      "3F8M0T",
+      "M54KDN",
+      "0FW1BX",
+      "B2F5JO",
+      "7MIJRH"
+    ],
+    "codesFile": "data/exam_codes/exam_1_codes.txt",
+    "examCode": "T4P41Y",
+    "createdAt": "2025-10-26T13:23:56.310Z"
+  }
+]
